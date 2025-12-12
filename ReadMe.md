@@ -60,9 +60,7 @@ src
 
 Contributions to the development of this framework are welcome! Feel free to open issues or submit pull requests. Your feedback and contributions are highly appreciated!
 
-## License
 
-This project is licensed under the [myROPA License](LICENSE).
 
 ## Acknowledgments
 
