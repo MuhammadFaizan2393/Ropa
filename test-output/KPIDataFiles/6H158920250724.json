@@ -1,0 +1,58 @@
+[
+  {
+    "kpi": "Harvested area",
+    "value": "11.3"
+  },
+  {
+    "kpi": "Ø Area output",
+    "value": "0.81"
+  },
+  {
+    "kpi": "Ø Harvesting speed",
+    "value": "6.4"
+  },
+  {
+    "kpi": "Ø Fuel consumption field",
+    "value": "38.1"
+  },
+  {
+    "kpi": "Engine operating hours",
+    "value": "13:55"
+  },
+  {
+    "kpi": "Harvesting time",
+    "value": "05:47"
+  },
+  {
+    "kpi": "Road distance",
+    "value": "10.61"
+  },
+  {
+    "kpi": "Ø Fuel consumption lifting",
+    "value": "26.7"
+  },
+  {
+    "kpi": "Ø Empty run field",
+    "value": "1274"
+  },
+  {
+    "kpi": "total_fuel_consumption",
+    "value": "447.7"
+  },
+  {
+    "kpi": "Lifetime Harvested area",
+    "value": "9928.2"
+  },
+  {
+    "kpi": "Lifetime Engine operating hours",
+    "value": "11743:35"
+  },
+  {
+    "kpi": "Seasonal Harvested area",
+    "value": "501.0"
+  },
+  {
+    "kpi": "Seasonal Engine operating hours",
+    "value": "583:08"
+  }
+]

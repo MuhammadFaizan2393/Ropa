@@ -1,0 +1,52 @@
+[
+  {
+    "unit": "hh:mm",
+    "kpi": "EngineOperatingHours",
+    "value": "00:06"
+  },
+  {
+    "unit": "hh:mm",
+    "kpi": "LifetimeEngineOperatingHours",
+    "value": "4385:01"
+  },
+  {
+    "unit": "",
+    "kpi": "FuelConsumptionField",
+    "value": "0.00"
+  },
+  {
+    "unit": "hh:mm",
+    "kpi": "SeasonalEngineOperatingHours",
+    "value": "4145:50"
+  },
+  {
+    "unit": "",
+    "kpi": "AreaOutput",
+    "value": "0.00"
+  },
+  {
+    "unit": "",
+    "kpi": "TotalFuelConsumption",
+    "value": "0.91"
+  },
+  {
+    "unit": "",
+    "kpi": "SeasonalHarvestedArea",
+    "value": "5387.35"
+  },
+  {
+    "unit": "",
+    "kpi": "Harvestedarea",
+    "value": "0.00"
+  },
+  {
+    "unit": "",
+    "kpi": "RoadDistance",
+    "value": "0.00"
+  },
+  {
+    "unit": "",
+    "kpi": "LifetimeHarvestedArea",
+    "value": "5811.28"
+  }
+]

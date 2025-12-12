@@ -1,0 +1,9 @@
+Spark.html
+workspace.xml
+.idea/
+*.iml
+tasks.xml
+target/
+allure-results/
+allure-report/
+playwright-report/

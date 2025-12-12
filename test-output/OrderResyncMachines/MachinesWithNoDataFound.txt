@@ -1,0 +1,31 @@
+6F1444 : NoDataFoundForOrder - No data
+6G1519 : NoDataFoundForOrder - Multiple orders
+6H1559 : NoDataFoundForOrder - This is not rightly working - order Sort issue in Rconnect - Order not received but machine harvested -
+6H1647 : NoDataFoundForOrder - Multiple orders
+6H1595 : NoDataFoundForOrder - Multiple orders
+6J1694 : NoDataFoundForOrder - Multiple orders
+6J1770 : NoDataFoundForOrder - Multiple orders
+6J1812 : NoDataFoundForOrder - Multiple orders
+6J1814 : NoDataFoundForOrder - Multiple orders
+6J1829 : NoDataFoundForOrder - Multiple orders
+6J1833 : NoDataFoundForOrder - Multiple orders
+6K1846 : NoDataFoundForOrder 
+6K1847 : NoDataFoundForOrder 
+6K1856 : NoDataFoundForOrder 
+6K1859 : NoDataFoundForOrder 
+6K1876 : NoDataFoundForOrder 
+6K1877 : NoDataFoundForOrder 
+6K1903 : NoDataFoundForOrder 
+6L1942 : NoDataFoundForOrder 
+6R2262 : NoDataFoundForOrder 
+6R2354 : NoDataFoundForOrder 
+6H1655 : NoDataFoundForOrder 
+6J1796 : NoDataFoundForOrder 
+6J1807 : NoDataFoundForOrder 
+6J1825 : NoDataFoundForOrder 
+6K1882 : NoDataFoundForOrder 
+6M2061 : NoDataFoundForOrder 
+6J1816 : NoDataFoundForOrder 
+6K1872 : NoDataFoundForOrder 
+6K1898 : NoDataFoundForOrder 
+6N2125 : NoDataFoundForOrder 

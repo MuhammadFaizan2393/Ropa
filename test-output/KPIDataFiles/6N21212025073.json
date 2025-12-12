@@ -1,0 +1,30 @@
+[
+  {
+    "kpi": "Ø Empty run field",
+    "value": "772"
+  },
+  {
+    "kpi": "total_fuel_consumption",
+    "value": "1067.2"
+  },
+  {
+    "kpi": "Location",
+    "value": "Неизвестная"
+  },
+  {
+    "kpi": "Lifetime Harvested area",
+    "value": "5528.5"
+  },
+  {
+    "kpi": "Lifetime Engine operating hours",
+    "value": "4231:30"
+  },
+  {
+    "kpi": "Seasonal Harvested area",
+    "value": "141.2"
+  },
+  {
+    "kpi": "Seasonal Engine operating hours",
+    "value": "86:00"
+  }
+]
