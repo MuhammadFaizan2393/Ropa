@@ -1,0 +1,57 @@
+[
+  {
+    "unit": "",
+    "kpi": "engine_operating_hours",
+    "value": "11.49611111111111"
+  },
+  {
+    "unit": "",
+    "kpi": "total_fuel_consumption",
+    "value": "454.178"
+  },
+  {
+    "unit": "",
+    "kpi": "fuel_consumption_field",
+    "value": "36.97283480271245"
+  },
+  {
+    "unit": "",
+    "kpi": "lifetime_harvested_area",
+    "value": "9951.1686"
+  },
+  {
+    "unit": "",
+    "kpi": "lifetime_engine_operating_hours",
+    "value": "11769.67861111111"
+  },
+  {
+    "unit": "",
+    "kpi": "Harvestedarea",
+    "value": "12.2841"
+  },
+  {
+    "unit": "",
+    "kpi": "seasonal_harvested_area",
+    "value": "411.7517"
+  },
+  {
+    "unit": "",
+    "kpi": "total_distance_field",
+    "value": "55.344"
+  },
+  {
+    "unit": "",
+    "kpi": "road_distance",
+    "value": "22.264"
+  },
+  {
+    "unit": "",
+    "kpi": "seasonal_engine_operating_hours",
+    "value": "475.2"
+  },
+  {
+    "unit": "",
+    "kpi": "area_output",
+    "value": "1.0685439520610835"
+  }
+]

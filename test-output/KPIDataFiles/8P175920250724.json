@@ -1,0 +1,78 @@
+[
+  {
+    "kpi": "Loading amount",
+    "value": "565.2"
+  },
+  {
+    "kpi": "Loading time",
+    "value": "03:50"
+  },
+  {
+    "kpi": "Distance loading",
+    "value": "0.00"
+  },
+  {
+    "kpi": "Road distance",
+    "value": "26.97"
+  },
+  {
+    "kpi": "Engine operating hours",
+    "value": "07:55"
+  },
+  {
+    "kpi": "total_fuel_consumption",
+    "value": "149.9"
+  },
+  {
+    "kpi": "Consumption/time",
+    "value": "18.9"
+  },
+  {
+    "kpi": "Consumption",
+    "value": "0.00"
+  },
+  {
+    "kpi": "Motor rpm loading",
+    "value": "0"
+  },
+  {
+    "kpi": "Loading performance machine drive On",
+    "value": "146.9"
+  },
+  {
+    "kpi": "Loading capacity",
+    "value": "71.3"
+  },
+  {
+    "kpi": "Feed",
+    "value": "83.4"
+  },
+  {
+    "kpi": "Location",
+    "value": "Str."
+  },
+  {
+    "kpi": "Lifetime Engine operating hours",
+    "value": "823:54"
+  },
+  {
+    "kpi": "Lifetime Loading time",
+    "value": "248:24"
+  },
+  {
+    "kpi": "Seasonal Loading amount",
+    "value": "48342.3"
+  },
+  {
+    "kpi": "Seasonal Engine operating hours",
+    "value": "19:42"
+  },
+  {
+    "kpi": "Loading time",
+    "value": "138:42"
+  },
+  {
+    "kpi": "Loading amount",
+    "value": "8775.4"
+  }
+]

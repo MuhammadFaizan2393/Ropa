@@ -1,0 +1,45 @@
+[ {
+  "unit" : "hh:mm",
+  "kpi" : "EngineOperatingHours",
+  "value" : "19:00"
+}, {
+  "unit" : "",
+  "kpi" : "FuelConsumptionField",
+  "value" : "54.13"
+}, {
+  "unit" : "",
+  "kpi" : "AreaOutput",
+  "value" : "0.75"
+}, {
+  "unit" : "",
+  "kpi" : "TotalFuelConsumption",
+  "value" : "772.57"
+}, {
+  "unit" : "",
+  "kpi" : "Harvestedarea",
+  "value" : "14.27"
+}, {
+  "unit" : "",
+  "kpi" : "RoadDistance",
+  "value" : "21.70"
+}, {
+  "unit" : "",
+  "kpi" : "LifetimeHarvestedArea",
+  "value" : "8791.62"
+}, {
+  "unit" : "km/h",
+  "kpi" : "Harvesting speed",
+  "value" : "5.58"
+}, {
+  "unit" : "seconds",
+  "kpi" : "Harvesting Time",
+  "value" : "07:41"
+}, {
+  "unit" : "meters",
+  "kpi" : "Total Distance Field",
+  "value" : "101858.0"
+}, {
+  "unit" : "meters",
+  "kpi" : "Empty Run Field",
+  "value" : "4118.36"
+} ]

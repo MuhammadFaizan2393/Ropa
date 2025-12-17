@@ -1,0 +1,942 @@
+Nov 18, 2025 7:03:15 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:18:38.21 to 2025-10-06T03:19:31.011 = 0 minutes, 52 seconds, 801000000 nanoseconds, distance = 71.00
+Nov 18, 2025 7:03:16 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:19:58.029 to 2025-10-06T03:19:58.718 = 0 minutes, 0 seconds, 689000000 nanoseconds, distance = 1.00
+Nov 18, 2025 7:03:24 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:20:48.214 to 2025-10-06T03:21:35.221 = 0 minutes, 47 seconds, 7000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:24 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:22:31.911 to 2025-10-06T03:23:17.712 = 0 minutes, 45 seconds, 801000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:24 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:23:57.526 to 2025-10-06T03:26:58.028 = 3 minutes, 0 seconds, 502000000 nanoseconds, distance = 312.00
+Nov 18, 2025 7:03:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:27:49.53 to 2025-10-06T03:28:52.031 = 1 minutes, 2 seconds, 501000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:29:41.421 to 2025-10-06T03:30:51.736 = 1 minutes, 10 seconds, 315000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:30:57.028 to 2025-10-06T03:31:09.337 = 0 minutes, 12 seconds, 309000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:32:02.733 to 2025-10-06T03:32:54.628 = 0 minutes, 51 seconds, 895000000 nanoseconds, distance = 62.00
+Nov 18, 2025 7:03:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:33:27.528 to 2025-10-06T03:34:14.626 = 0 minutes, 47 seconds, 98000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:34:45.624 to 2025-10-06T03:35:28.836 = 0 minutes, 43 seconds, 212000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:26 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:37:32.243 to 2025-10-06T03:39:45.033 = 2 minutes, 12 seconds, 790000000 nanoseconds, distance = 236.00
+Nov 18, 2025 7:03:26 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:40:14.049 to 2025-10-06T03:40:52.04 = 0 minutes, 37 seconds, 991000000 nanoseconds, distance = 33.00
+Nov 18, 2025 7:03:26 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:41:12.733 to 2025-10-06T03:42:09.448 = 0 minutes, 56 seconds, 715000000 nanoseconds, distance = 74.00
+Nov 18, 2025 7:03:26 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:43:09.355 to 2025-10-06T03:44:01.45 = 0 minutes, 52 seconds, 95000000 nanoseconds, distance = 77.00
+Nov 18, 2025 7:03:27 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:44:25.542 to 2025-10-06T03:46:29.147 = 2 minutes, 3 seconds, 605000000 nanoseconds, distance = 198.00
+Nov 18, 2025 7:03:27 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:46:44.86 to 2025-10-06T03:47:01.85 = 0 minutes, 16 seconds, 990000000 nanoseconds, distance = 9.00
+Nov 18, 2025 7:03:27 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:47:19.444 to 2025-10-06T03:47:49.755 = 0 minutes, 30 seconds, 311000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:27 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:49:51.365 to 2025-10-06T03:52:26.965 = 2 minutes, 35 seconds, 600000000 nanoseconds, distance = 251.00
+Nov 18, 2025 7:03:27 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:52:46.056 to 2025-10-06T03:53:39.651 = 0 minutes, 53 seconds, 595000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:27 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:54:36.568 to 2025-10-06T03:56:52.66 = 2 minutes, 16 seconds, 92000000 nanoseconds, distance = 266.00
+Nov 18, 2025 7:03:28 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T03:59:26.16 to 2025-10-06T04:01:53.292 = 2 minutes, 27 seconds, 132000000 nanoseconds, distance = 276.00
+Nov 18, 2025 7:03:28 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:02:46.575 to 2025-10-06T04:05:35.374 = 2 minutes, 48 seconds, 799000000 nanoseconds, distance = 314.00
+Nov 18, 2025 7:03:28 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:08:22.583 to 2025-10-06T04:09:01.592 = 0 minutes, 39 seconds, 9000000 nanoseconds, distance = 53.00
+Nov 18, 2025 7:03:28 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:09:42.986 to 2025-10-06T04:09:43.673 = 0 minutes, 0 seconds, 687000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:28 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:09:44.071 to 2025-10-06T04:10:23.477 = 0 minutes, 39 seconds, 406000000 nanoseconds, distance = 45.00
+Nov 18, 2025 7:03:28 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:11:05.08 to 2025-10-06T04:11:54.776 = 0 minutes, 49 seconds, 696000000 nanoseconds, distance = 52.00
+Nov 18, 2025 7:03:28 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:12:28.574 to 2025-10-06T04:13:10.494 = 0 minutes, 41 seconds, 920000000 nanoseconds, distance = 45.00
+Nov 18, 2025 7:03:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:13:25.18 to 2025-10-06T04:13:38.275 = 0 minutes, 13 seconds, 95000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:14:17.78 to 2025-10-06T04:16:00.797 = 1 minutes, 43 seconds, 17000000 nanoseconds, distance = 142.00
+Nov 18, 2025 7:03:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:17:24.886 to 2025-10-06T04:19:19.804 = 1 minutes, 54 seconds, 918000000 nanoseconds, distance = 156.00
+Nov 18, 2025 7:03:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:19:36.705 to 2025-10-06T04:19:46.992 = 0 minutes, 10 seconds, 287000000 nanoseconds, distance = 3.00
+Nov 18, 2025 7:03:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:20:58.593 to 2025-10-06T04:23:00.11 = 2 minutes, 1 seconds, 517000000 nanoseconds, distance = 113.00
+Nov 18, 2025 7:03:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:24:04.512 to 2025-10-06T04:25:59.893 = 1 minutes, 55 seconds, 381000000 nanoseconds, distance = 113.00
+Nov 18, 2025 7:03:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:27:02.108 to 2025-10-06T04:29:02.104 = 1 minutes, 59 seconds, 996000000 nanoseconds, distance = 101.00
+Nov 18, 2025 7:03:30 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:30:44.004 to 2025-10-06T04:30:52.008 = 0 minutes, 8 seconds, 4000000 nanoseconds, distance = 4.00
+Nov 18, 2025 7:03:30 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:33:54.609 to 2025-10-06T04:35:48.416 = 1 minutes, 53 seconds, 807000000 nanoseconds, distance = 103.00
+Nov 18, 2025 7:03:31 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:36:42.208 to 2025-10-06T04:36:56.819 = 0 minutes, 14 seconds, 611000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:31 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:37:27.508 to 2025-10-06T04:38:03.123 = 0 minutes, 35 seconds, 615000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:32 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:38:28.523 to 2025-10-06T04:38:41.918 = 0 minutes, 13 seconds, 395000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:32 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:39:23.62 to 2025-10-06T04:40:12.26 = 0 minutes, 48 seconds, 640000000 nanoseconds, distance = 68.00
+Nov 18, 2025 7:03:32 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:40:56.915 to 2025-10-06T04:41:32.619 = 0 minutes, 35 seconds, 704000000 nanoseconds, distance = 57.00
+Nov 18, 2025 7:03:33 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:42:09.726 to 2025-10-06T04:43:27.431 = 1 minutes, 17 seconds, 705000000 nanoseconds, distance = 130.00
+Nov 18, 2025 7:03:33 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:45:19.836 to 2025-10-06T04:47:35.423 = 2 minutes, 15 seconds, 587000000 nanoseconds, distance = 248.00
+Nov 18, 2025 7:03:33 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:48:27.035 to 2025-10-06T04:52:01.651 = 3 minutes, 34 seconds, 616000000 nanoseconds, distance = 391.00
+Nov 18, 2025 7:03:33 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:52:46.445 to 2025-10-06T04:54:14.747 = 1 minutes, 28 seconds, 302000000 nanoseconds, distance = 138.00
+Nov 18, 2025 7:03:34 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:56:28.939 to 2025-10-06T04:56:29.949 = 0 minutes, 1 seconds, 10000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:35 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:56:30.653 to 2025-10-06T04:58:58.351 = 2 minutes, 27 seconds, 698000000 nanoseconds, distance = 209.00
+Nov 18, 2025 7:03:35 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T04:59:40.644 to 2025-10-06T05:03:13.247 = 3 minutes, 32 seconds, 603000000 nanoseconds, distance = 379.00
+Nov 18, 2025 7:03:36 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:03:35.548 to 2025-10-06T05:03:55.048 = 0 minutes, 19 seconds, 500000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:36 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:04:30.743 to 2025-10-06T05:05:09.654 = 0 minutes, 38 seconds, 911000000 nanoseconds, distance = 41.00
+Nov 18, 2025 7:03:36 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:06:00.362 to 2025-10-06T05:07:07.165 = 1 minutes, 6 seconds, 803000000 nanoseconds, distance = 110.00
+Nov 18, 2025 7:03:36 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:09:15.366 to 2025-10-06T05:11:37.072 = 2 minutes, 21 seconds, 706000000 nanoseconds, distance = 134.00
+Nov 18, 2025 7:03:37 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:12:22.962 to 2025-10-06T05:16:15.362 = 3 minutes, 52 seconds, 400000000 nanoseconds, distance = 338.00
+Nov 18, 2025 7:03:37 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:17:21.285 to 2025-10-06T05:18:52.884 = 1 minutes, 31 seconds, 599000000 nanoseconds, distance = 162.00
+Nov 18, 2025 7:03:37 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:21:04.581 to 2025-10-06T05:23:08.874 = 2 minutes, 4 seconds, 293000000 nanoseconds, distance = 236.00
+Nov 18, 2025 7:03:37 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:23:57.589 to 2025-10-06T05:27:12.891 = 3 minutes, 15 seconds, 302000000 nanoseconds, distance = 420.00
+Nov 18, 2025 7:03:38 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:27:42.209 to 2025-10-06T05:29:34.083 = 1 minutes, 51 seconds, 874000000 nanoseconds, distance = 213.00
+Nov 18, 2025 7:03:38 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:32:23.592 to 2025-10-06T05:34:03.595 = 1 minutes, 40 seconds, 3000000 nanoseconds, distance = 216.00
+Nov 18, 2025 7:03:39 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:34:40.302 to 2025-10-06T05:34:52.287 = 0 minutes, 11 seconds, 985000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:39 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:35:35.591 to 2025-10-06T05:36:54.293 = 1 minutes, 18 seconds, 702000000 nanoseconds, distance = 133.00
+Nov 18, 2025 7:03:40 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:37:59.004 to 2025-10-06T05:39:13.509 = 1 minutes, 14 seconds, 505000000 nanoseconds, distance = 140.00
+Nov 18, 2025 7:03:40 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:40:07.712 to 2025-10-06T05:41:34.011 = 1 minutes, 26 seconds, 299000000 nanoseconds, distance = 149.00
+Nov 18, 2025 7:03:40 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:42:34.515 to 2025-10-06T05:45:35.212 = 3 minutes, 0 seconds, 697000000 nanoseconds, distance = 357.00
+Nov 18, 2025 7:03:40 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:48:02.411 to 2025-10-06T05:48:31.52 = 0 minutes, 29 seconds, 109000000 nanoseconds, distance = 45.00
+Nov 18, 2025 7:03:40 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:49:04.619 to 2025-10-06T05:51:24.106 = 2 minutes, 19 seconds, 487000000 nanoseconds, distance = 223.00
+Nov 18, 2025 7:03:40 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:52:12.717 to 2025-10-06T05:53:59.624 = 1 minutes, 46 seconds, 907000000 nanoseconds, distance = 198.00
+Nov 18, 2025 7:03:41 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:54:40.733 to 2025-10-06T05:56:04.525 = 1 minutes, 23 seconds, 792000000 nanoseconds, distance = 148.00
+Nov 18, 2025 7:03:41 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T05:56:56.027 to 2025-10-06T05:59:18.226 = 2 minutes, 22 seconds, 199000000 nanoseconds, distance = 216.00
+Nov 18, 2025 7:03:41 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:02:02.424 to 2025-10-06T06:02:03.844 = 0 minutes, 1 seconds, 420000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:42 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:02:24.023 to 2025-10-06T06:03:24.942 = 1 minutes, 0 seconds, 919000000 nanoseconds, distance = 102.00
+Nov 18, 2025 7:03:42 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:03:52.946 to 2025-10-06T06:07:10.532 = 3 minutes, 17 seconds, 586000000 nanoseconds, distance = 426.00
+Nov 18, 2025 7:03:42 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:07:17.152 to 2025-10-06T06:07:21.449 = 0 minutes, 4 seconds, 297000000 nanoseconds, distance = 11.00
+Nov 18, 2025 7:03:43 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:08:08.149 to 2025-10-06T06:09:31.551 = 1 minutes, 23 seconds, 402000000 nanoseconds, distance = 101.00
+Nov 18, 2025 7:03:43 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:10:22.742 to 2025-10-06T06:12:29.041 = 2 minutes, 6 seconds, 299000000 nanoseconds, distance = 266.00
+Nov 18, 2025 7:03:43 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:17:19.552 to 2025-10-06T06:17:19.951 = 0 minutes, 0 seconds, 399000000 nanoseconds, distance = 17.00
+Nov 18, 2025 7:03:43 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:17:20.259 to 2025-10-06T06:18:38.253 = 1 minutes, 17 seconds, 994000000 nanoseconds, distance = 114.00
+Nov 18, 2025 7:03:43 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:19:02.554 to 2025-10-06T06:22:23.549 = 3 minutes, 20 seconds, 995000000 nanoseconds, distance = 348.00
+Nov 18, 2025 7:03:44 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:22:59.467 to 2025-10-06T06:25:46.061 = 2 minutes, 46 seconds, 594000000 nanoseconds, distance = 313.00
+Nov 18, 2025 7:03:44 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:26:01.662 to 2025-10-06T06:26:24.168 = 0 minutes, 22 seconds, 506000000 nanoseconds, distance = 14.00
+Nov 18, 2025 7:03:44 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:26:44.872 to 2025-10-06T06:26:53.652 = 0 minutes, 8 seconds, 780000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:44 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:30:13.08 to 2025-10-06T06:31:08.261 = 0 minutes, 55 seconds, 181000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:45 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:31:40.38 to 2025-10-06T06:32:39.569 = 0 minutes, 59 seconds, 189000000 nanoseconds, distance = 100.00
+Nov 18, 2025 7:03:45 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:32:58.966 to 2025-10-06T06:33:11.067 = 0 minutes, 12 seconds, 101000000 nanoseconds, distance = 10.00
+Nov 18, 2025 7:03:45 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:33:32.866 to 2025-10-06T06:34:19.167 = 0 minutes, 46 seconds, 301000000 nanoseconds, distance = 81.00
+Nov 18, 2025 7:03:45 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:34:37.879 to 2025-10-06T06:36:40.37 = 2 minutes, 2 seconds, 491000000 nanoseconds, distance = 224.00
+Nov 18, 2025 7:03:46 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:36:48.47 to 2025-10-06T06:37:09.971 = 0 minutes, 21 seconds, 501000000 nanoseconds, distance = 46.00
+Nov 18, 2025 7:03:46 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:37:47.57 to 2025-10-06T06:39:09.993 = 1 minutes, 22 seconds, 423000000 nanoseconds, distance = 145.00
+Nov 18, 2025 7:03:47 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:40:00.98 to 2025-10-06T06:40:27.775 = 0 minutes, 26 seconds, 795000000 nanoseconds, distance = 46.00
+Nov 18, 2025 7:03:47 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:40:48.175 to 2025-10-06T06:43:37.681 = 2 minutes, 49 seconds, 506000000 nanoseconds, distance = 261.00
+Nov 18, 2025 7:03:47 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:46:01.792 to 2025-10-06T06:46:02.5 = 0 minutes, 0 seconds, 708000000 nanoseconds, distance = 30.00
+Nov 18, 2025 7:03:47 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:46:02.7 to 2025-10-06T06:47:09.283 = 1 minutes, 6 seconds, 583000000 nanoseconds, distance = 100.00
+Nov 18, 2025 7:03:47 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:47:40.399 to 2025-10-06T06:50:59.308 = 3 minutes, 18 seconds, 909000000 nanoseconds, distance = 336.00
+Nov 18, 2025 7:03:48 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:51:16.802 to 2025-10-06T06:51:29.493 = 0 minutes, 12 seconds, 691000000 nanoseconds, distance = 5.00
+Nov 18, 2025 7:03:48 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:51:53.112 to 2025-10-06T06:52:46.499 = 0 minutes, 53 seconds, 387000000 nanoseconds, distance = 55.00
+Nov 18, 2025 7:03:49 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:53:12.406 to 2025-10-06T06:53:40.914 = 0 minutes, 28 seconds, 508000000 nanoseconds, distance = 41.00
+Nov 18, 2025 7:03:49 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T06:53:59.399 to 2025-10-06T06:57:26.817 = 3 minutes, 27 seconds, 418000000 nanoseconds, distance = 369.00
+Nov 18, 2025 7:03:49 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:00:21.31 to 2025-10-06T07:00:51.103 = 0 minutes, 29 seconds, 793000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:50 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:01:08.22 to 2025-10-06T07:01:15.105 = 0 minutes, 6 seconds, 885000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:50 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:01:28.908 to 2025-10-06T07:01:33.009 = 0 minutes, 4 seconds, 101000000 nanoseconds, distance = 1.00
+Nov 18, 2025 7:03:51 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:01:54.307 to 2025-10-06T07:01:59.523 = 0 minutes, 5 seconds, 216000000 nanoseconds, distance = 12.00
+Nov 18, 2025 7:03:51 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:02:33.025 to 2025-10-06T07:02:43.212 = 0 minutes, 10 seconds, 187000000 nanoseconds, distance = 27.00
+Nov 18, 2025 7:03:51 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:03:02.421 to 2025-10-06T07:03:18.719 = 0 minutes, 16 seconds, 298000000 nanoseconds, distance = 15.00
+Nov 18, 2025 7:03:51 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:03:42.128 to 2025-10-06T07:03:52.005 = 0 minutes, 9 seconds, 877000000 nanoseconds, distance = 5.00
+Nov 18, 2025 7:03:51 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:04:10.33 to 2025-10-06T07:04:23.709 = 0 minutes, 13 seconds, 379000000 nanoseconds, distance = 14.00
+Nov 18, 2025 7:03:52 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:05:02.512 to 2025-10-06T07:05:15.021 = 0 minutes, 12 seconds, 509000000 nanoseconds, distance = 16.00
+Nov 18, 2025 7:03:52 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:05:35.825 to 2025-10-06T07:05:47.01 = 0 minutes, 11 seconds, 185000000 nanoseconds, distance = 3.00
+Nov 18, 2025 7:03:53 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:06:05.432 to 2025-10-06T07:06:17.425 = 0 minutes, 11 seconds, 993000000 nanoseconds, distance = 2.00
+Nov 18, 2025 7:03:53 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:06:34.217 to 2025-10-06T07:06:40.634 = 0 minutes, 6 seconds, 417000000 nanoseconds, distance = 5.00
+Nov 18, 2025 7:03:54 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:07:12.124 to 2025-10-06T07:07:32.016 = 0 minutes, 19 seconds, 892000000 nanoseconds, distance = 22.00
+Nov 18, 2025 7:03:54 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:07:58.93 to 2025-10-06T07:11:34.531 = 3 minutes, 35 seconds, 601000000 nanoseconds, distance = 331.00
+Nov 18, 2025 7:03:55 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:12:00.533 to 2025-10-06T07:14:46.425 = 2 minutes, 45 seconds, 892000000 nanoseconds, distance = 368.00
+Nov 18, 2025 7:03:55 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:15:44.055 to 2025-10-06T07:16:19.127 = 0 minutes, 35 seconds, 72000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:55 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:19:12.069 to 2025-10-06T07:19:12.839 = 0 minutes, 0 seconds, 770000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:55 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:19:14.232 to 2025-10-06T07:19:19.933 = 0 minutes, 5 seconds, 701000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:55 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:20:12.546 to 2025-10-06T07:20:59.532 = 0 minutes, 46 seconds, 986000000 nanoseconds, distance = 61.00
+Nov 18, 2025 7:03:55 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:21:17.049 to 2025-10-06T07:21:27.447 = 0 minutes, 10 seconds, 398000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:55 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:21:47.849 to 2025-10-06T07:24:54.457 = 3 minutes, 6 seconds, 608000000 nanoseconds, distance = 323.00
+Nov 18, 2025 7:03:56 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:25:14.153 to 2025-10-06T07:25:19.16 = 0 minutes, 5 seconds, 7000000 nanoseconds, distance = 8.00
+Nov 18, 2025 7:03:56 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:25:35.758 to 2025-10-06T07:25:44.851 = 0 minutes, 9 seconds, 93000000 nanoseconds, distance = 5.00
+Nov 18, 2025 7:03:57 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:26:10.647 to 2025-10-06T07:26:14.441 = 0 minutes, 3 seconds, 794000000 nanoseconds, distance = 12.00
+Nov 18, 2025 7:03:57 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:26:49.442 to 2025-10-06T07:27:06.353 = 0 minutes, 16 seconds, 911000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:57 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:27:26.095 to 2025-10-06T07:27:34.542 = 0 minutes, 8 seconds, 447000000 nanoseconds, distance = 3.00
+Nov 18, 2025 7:03:57 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:27:50.641 to 2025-10-06T07:28:02.453 = 0 minutes, 11 seconds, 812000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:57 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:28:29.359 to 2025-10-06T07:28:33.35 = 0 minutes, 3 seconds, 991000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:57 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:28:49.445 to 2025-10-06T07:28:55.058 = 0 minutes, 5 seconds, 613000000 nanoseconds, distance = 29.00
+Nov 18, 2025 7:03:58 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:29:10.249 to 2025-10-06T07:29:15.85 = 0 minutes, 5 seconds, 601000000 nanoseconds, distance = 4.00
+Nov 18, 2025 7:03:58 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:29:35.063 to 2025-10-06T07:29:42.16 = 0 minutes, 7 seconds, 97000000 nanoseconds, distance = 5.00
+Nov 18, 2025 7:03:58 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:29:56.95 to 2025-10-06T07:30:03.067 = 0 minutes, 6 seconds, 117000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:58 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:32:15.649 to 2025-10-06T07:32:21.445 = 0 minutes, 5 seconds, 796000000 nanoseconds, distance = 6.00
+Nov 18, 2025 7:03:58 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:32:35.656 to 2025-10-06T07:32:41.558 = 0 minutes, 5 seconds, 902000000 nanoseconds, distance = 4.00
+Nov 18, 2025 7:03:58 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:33:07.069 to 2025-10-06T07:33:11.654 = 0 minutes, 4 seconds, 585000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:59 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:33:59.757 to 2025-10-06T07:37:19.952 = 3 minutes, 20 seconds, 195000000 nanoseconds, distance = 407.00
+Nov 18, 2025 7:03:59 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:37:46.852 to 2025-10-06T07:41:03.066 = 3 minutes, 16 seconds, 214000000 nanoseconds, distance = 424.00
+Nov 18, 2025 7:03:59 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:41:48.471 to 2025-10-06T07:42:44.165 = 0 minutes, 55 seconds, 694000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:03:59 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:45:07.784 to 2025-10-06T07:45:11.671 = 0 minutes, 3 seconds, 887000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:00 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:45:38.576 to 2025-10-06T07:48:06.478 = 2 minutes, 27 seconds, 902000000 nanoseconds, distance = 324.00
+Nov 18, 2025 7:04:00 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:48:30.48 to 2025-10-06T07:51:45.982 = 3 minutes, 15 seconds, 502000000 nanoseconds, distance = 329.00
+Nov 18, 2025 7:04:00 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:52:18.272 to 2025-10-06T07:53:50.2 = 1 minutes, 31 seconds, 928000000 nanoseconds, distance = 100.00
+Nov 18, 2025 7:04:00 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:56:39.404 to 2025-10-06T07:58:34.889 = 1 minutes, 55 seconds, 485000000 nanoseconds, distance = 238.00
+Nov 18, 2025 7:04:00 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T07:59:02.885 to 2025-10-06T08:02:23.402 = 3 minutes, 20 seconds, 517000000 nanoseconds, distance = 373.00
+Nov 18, 2025 7:04:00 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:02:58.301 to 2025-10-06T08:04:51.404 = 1 minutes, 53 seconds, 103000000 nanoseconds, distance = 230.00
+Nov 18, 2025 7:04:01 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:07:49.8 to 2025-10-06T08:09:17.907 = 1 minutes, 28 seconds, 107000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:01 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:09:43.804 to 2025-10-06T08:12:52.907 = 3 minutes, 9 seconds, 103000000 nanoseconds, distance = 412.00
+Nov 18, 2025 7:04:01 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:13:19.707 to 2025-10-06T08:15:08.807 = 1 minutes, 49 seconds, 100000000 nanoseconds, distance = 216.00
+Nov 18, 2025 7:04:01 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:18:48.122 to 2025-10-06T08:20:16.328 = 1 minutes, 28 seconds, 206000000 nanoseconds, distance = 118.00
+Nov 18, 2025 7:04:01 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:20:39.614 to 2025-10-06T08:23:49.217 = 3 minutes, 9 seconds, 603000000 nanoseconds, distance = 409.00
+Nov 18, 2025 7:04:01 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:24:31.92 to 2025-10-06T08:26:34.729 = 2 minutes, 2 seconds, 809000000 nanoseconds, distance = 208.00
+Nov 18, 2025 7:04:02 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:29:27.125 to 2025-10-06T08:30:44.836 = 1 minutes, 17 seconds, 711000000 nanoseconds, distance = 191.00
+Nov 18, 2025 7:04:02 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:31:11.947 to 2025-10-06T08:33:09.754 = 1 minutes, 57 seconds, 807000000 nanoseconds, distance = 247.00
+Nov 18, 2025 7:04:03 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:33:28.247 to 2025-10-06T08:34:53.948 = 1 minutes, 25 seconds, 701000000 nanoseconds, distance = 173.00
+Nov 18, 2025 7:04:03 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:35:20.144 to 2025-10-06T08:36:34.64 = 1 minutes, 14 seconds, 496000000 nanoseconds, distance = 147.00
+Nov 18, 2025 7:04:03 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:36:50.741 to 2025-10-06T08:37:06.646 = 0 minutes, 15 seconds, 905000000 nanoseconds, distance = 20.00
+Nov 18, 2025 7:04:04 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:37:35.849 to 2025-10-06T08:38:38.553 = 1 minutes, 2 seconds, 704000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:04 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:41:22.054 to 2025-10-06T08:42:38.842 = 1 minutes, 16 seconds, 788000000 nanoseconds, distance = 113.00
+Nov 18, 2025 7:04:05 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:43:05.652 to 2025-10-06T08:46:04.447 = 2 minutes, 58 seconds, 795000000 nanoseconds, distance = 397.00
+Nov 18, 2025 7:04:05 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:46:15.753 to 2025-10-06T08:46:26.555 = 0 minutes, 10 seconds, 802000000 nanoseconds, distance = 17.00
+Nov 18, 2025 7:04:05 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T08:59:49.369 to 2025-10-06T09:00:35.371 = 0 minutes, 46 seconds, 2000000 nanoseconds, distance = 51.00
+Nov 18, 2025 7:04:05 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:01:07.566 to 2025-10-06T09:01:38.182 = 0 minutes, 30 seconds, 616000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:05 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:02:12.885 to 2025-10-06T09:02:47.984 = 0 minutes, 35 seconds, 99000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:05 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:03:20.783 to 2025-10-06T09:03:49.58 = 0 minutes, 28 seconds, 797000000 nanoseconds, distance = 40.00
+Nov 18, 2025 7:04:06 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:04:21.479 to 2025-10-06T09:04:49.878 = 0 minutes, 28 seconds, 399000000 nanoseconds, distance = 42.00
+Nov 18, 2025 7:04:06 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:05:18.991 to 2025-10-06T09:05:44.179 = 0 minutes, 25 seconds, 188000000 nanoseconds, distance = 43.00
+Nov 18, 2025 7:04:06 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:06:16.483 to 2025-10-06T09:06:29.682 = 0 minutes, 13 seconds, 199000000 nanoseconds, distance = 35.00
+Nov 18, 2025 7:04:06 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:06:45.585 to 2025-10-06T09:06:48.575 = 0 minutes, 2 seconds, 990000000 nanoseconds, distance = 6.00
+Nov 18, 2025 7:04:06 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:07:18.483 to 2025-10-06T09:10:29.684 = 3 minutes, 11 seconds, 201000000 nanoseconds, distance = 390.00
+Nov 18, 2025 7:04:07 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:11:00.389 to 2025-10-06T09:13:28.094 = 2 minutes, 27 seconds, 705000000 nanoseconds, distance = 309.00
+Nov 18, 2025 7:04:07 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:17:03.5 to 2025-10-06T09:17:51.097 = 0 minutes, 47 seconds, 597000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:07 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:18:09.9 to 2025-10-06T09:18:13.195 = 0 minutes, 3 seconds, 295000000 nanoseconds, distance = 10.00
+Nov 18, 2025 7:04:07 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:18:54.287 to 2025-10-06T09:21:54.701 = 3 minutes, 0 seconds, 414000000 nanoseconds, distance = 321.00
+Nov 18, 2025 7:04:08 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:22:26.408 to 2025-10-06T09:22:50.612 = 0 minutes, 24 seconds, 204000000 nanoseconds, distance = 45.00
+Nov 18, 2025 7:04:08 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:23:26.003 to 2025-10-06T09:23:53.402 = 0 minutes, 27 seconds, 399000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:08 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:24:29.604 to 2025-10-06T09:24:53.711 = 0 minutes, 24 seconds, 107000000 nanoseconds, distance = 77.00
+Nov 18, 2025 7:04:08 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:25:09.698 to 2025-10-06T09:25:13.607 = 0 minutes, 3 seconds, 909000000 nanoseconds, distance = 25.00
+Nov 18, 2025 7:04:08 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:25:42.412 to 2025-10-06T09:26:14.015 = 0 minutes, 31 seconds, 603000000 nanoseconds, distance = 35.00
+Nov 18, 2025 7:04:08 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:26:41.702 to 2025-10-06T09:29:01.203 = 2 minutes, 19 seconds, 501000000 nanoseconds, distance = 101.00
+Nov 18, 2025 7:04:09 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:33:37.712 to 2025-10-06T09:33:41.324 = 0 minutes, 3 seconds, 612000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:09 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:33:44.316 to 2025-10-06T09:33:48.932 = 0 minutes, 4 seconds, 616000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:10 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:33:49.308 to 2025-10-06T09:34:11.716 = 0 minutes, 22 seconds, 408000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:10 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:34:41.417 to 2025-10-06T09:35:02.114 = 0 minutes, 20 seconds, 697000000 nanoseconds, distance = 24.00
+Nov 18, 2025 7:04:11 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:35:43.322 to 2025-10-06T09:36:43.623 = 1 minutes, 0 seconds, 301000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:11 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:37:44.228 to 2025-10-06T09:38:11.329 = 0 minutes, 27 seconds, 101000000 nanoseconds, distance = 36.00
+Nov 18, 2025 7:04:11 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:38:30.028 to 2025-10-06T09:39:17.425 = 0 minutes, 47 seconds, 397000000 nanoseconds, distance = 73.00
+Nov 18, 2025 7:04:11 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:40:13.327 to 2025-10-06T09:41:13.817 = 1 minutes, 0 seconds, 490000000 nanoseconds, distance = 79.00
+Nov 18, 2025 7:04:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T09:42:22.334 to 2025-10-06T09:42:37.839 = 0 minutes, 15 seconds, 505000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:25:27.585 to 2025-10-06T10:25:40.689 = 0 minutes, 13 seconds, 104000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:25:51.077 to 2025-10-06T10:26:45.279 = 0 minutes, 54 seconds, 202000000 nanoseconds, distance = 70.00
+Nov 18, 2025 7:04:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:27:39.376 to 2025-10-06T10:28:26.48 = 0 minutes, 47 seconds, 104000000 nanoseconds, distance = 75.00
+Nov 18, 2025 7:04:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:29:08.403 to 2025-10-06T10:29:52.081 = 0 minutes, 43 seconds, 678000000 nanoseconds, distance = 73.00
+Nov 18, 2025 7:04:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:30:21.688 to 2025-10-06T10:30:31.798 = 0 minutes, 10 seconds, 110000000 nanoseconds, distance = 28.00
+Nov 18, 2025 7:04:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:30:58.484 to 2025-10-06T10:31:07.299 = 0 minutes, 8 seconds, 815000000 nanoseconds, distance = 24.00
+Nov 18, 2025 7:04:13 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:31:31.693 to 2025-10-06T10:33:51.705 = 2 minutes, 20 seconds, 12000000 nanoseconds, distance = 261.00
+Nov 18, 2025 7:04:13 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:34:00.585 to 2025-10-06T10:34:20.893 = 0 minutes, 20 seconds, 308000000 nanoseconds, distance = 40.00
+Nov 18, 2025 7:04:13 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:34:48.606 to 2025-10-06T10:35:03.694 = 0 minutes, 15 seconds, 88000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:13 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:35:31.005 to 2025-10-06T10:35:39.592 = 0 minutes, 8 seconds, 587000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:13 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:36:01.189 to 2025-10-06T10:36:13.401 = 0 minutes, 12 seconds, 212000000 nanoseconds, distance = 23.00
+Nov 18, 2025 7:04:14 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:36:21.205 to 2025-10-06T10:36:25.598 = 0 minutes, 4 seconds, 393000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:14 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:36:46.405 to 2025-10-06T10:37:10.201 = 0 minutes, 23 seconds, 796000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:14 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:40:35.9 to 2025-10-06T10:41:14.498 = 0 minutes, 38 seconds, 598000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:14 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:41:46.006 to 2025-10-06T10:42:21.805 = 0 minutes, 35 seconds, 799000000 nanoseconds, distance = 3.00
+Nov 18, 2025 7:04:14 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:43:03.413 to 2025-10-06T10:43:38.598 = 0 minutes, 35 seconds, 185000000 nanoseconds, distance = 60.00
+Nov 18, 2025 7:04:15 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:44:13.411 to 2025-10-06T10:44:48.916 = 0 minutes, 35 seconds, 505000000 nanoseconds, distance = 70.00
+Nov 18, 2025 7:04:15 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:45:34.412 to 2025-10-06T10:45:41.902 = 0 minutes, 7 seconds, 490000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:15 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:45:55.314 to 2025-10-06T10:45:58.999 = 0 minutes, 3 seconds, 685000000 nanoseconds, distance = 3.00
+Nov 18, 2025 7:04:16 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:46:08.811 to 2025-10-06T10:46:37.103 = 0 minutes, 28 seconds, 292000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:16 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:47:10.905 to 2025-10-06T10:47:36.71 = 0 minutes, 25 seconds, 805000000 nanoseconds, distance = 48.00
+Nov 18, 2025 7:04:16 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:48:04.215 to 2025-10-06T10:48:36.921 = 0 minutes, 32 seconds, 706000000 nanoseconds, distance = 66.00
+Nov 18, 2025 7:04:16 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:49:06.622 to 2025-10-06T10:49:39.515 = 0 minutes, 32 seconds, 893000000 nanoseconds, distance = 66.00
+Nov 18, 2025 7:04:16 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:50:08.109 to 2025-10-06T10:51:39.12 = 1 minutes, 31 seconds, 11000000 nanoseconds, distance = 189.00
+Nov 18, 2025 7:04:16 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:52:19.713 to 2025-10-06T10:53:45.121 = 1 minutes, 25 seconds, 408000000 nanoseconds, distance = 65.00
+Nov 18, 2025 7:04:17 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:54:00.916 to 2025-10-06T10:54:06.024 = 0 minutes, 5 seconds, 108000000 nanoseconds, distance = 32.00
+Nov 18, 2025 7:04:17 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T10:56:59.829 to 2025-10-06T10:58:25.72 = 1 minutes, 25 seconds, 891000000 nanoseconds, distance = 197.00
+Nov 18, 2025 7:04:17 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:00:10.622 to 2025-10-06T11:00:30.419 = 0 minutes, 19 seconds, 797000000 nanoseconds, distance = 3.00
+Nov 18, 2025 7:04:17 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:00:32.335 to 2025-10-06T11:03:30.441 = 2 minutes, 58 seconds, 106000000 nanoseconds, distance = 288.00
+Nov 18, 2025 7:04:17 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:03:53.929 to 2025-10-06T11:04:14.524 = 0 minutes, 20 seconds, 595000000 nanoseconds, distance = 19.00
+Nov 18, 2025 7:04:18 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:05:22.429 to 2025-10-06T11:07:11.73 = 1 minutes, 49 seconds, 301000000 nanoseconds, distance = 101.00
+Nov 18, 2025 7:04:19 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:07:36.332 to 2025-10-06T11:08:02.936 = 0 minutes, 26 seconds, 604000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:19 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:08:24.843 to 2025-10-06T11:08:38.051 = 0 minutes, 13 seconds, 208000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:19 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:08:50.549 to 2025-10-06T11:09:39.936 = 0 minutes, 49 seconds, 387000000 nanoseconds, distance = 72.00
+Nov 18, 2025 7:04:20 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:09:58.35 to 2025-10-06T11:10:09.348 = 0 minutes, 10 seconds, 998000000 nanoseconds, distance = 15.00
+Nov 18, 2025 7:04:20 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:10:35.943 to 2025-10-06T11:11:00.541 = 0 minutes, 24 seconds, 598000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:21 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:15:23.736 to 2025-10-06T11:16:58.651 = 1 minutes, 34 seconds, 915000000 nanoseconds, distance = 82.00
+Nov 18, 2025 7:04:21 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:17:09.648 to 2025-10-06T11:17:14.555 = 0 minutes, 4 seconds, 907000000 nanoseconds, distance = 16.00
+Nov 18, 2025 7:04:21 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:17:41.85 to 2025-10-06T11:17:47.344 = 0 minutes, 5 seconds, 494000000 nanoseconds, distance = 8.00
+Nov 18, 2025 7:04:21 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:18:00.553 to 2025-10-06T11:18:31.161 = 0 minutes, 30 seconds, 608000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:21 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:19:04.741 to 2025-10-06T11:19:05.661 = 0 minutes, 0 seconds, 920000000 nanoseconds, distance = 5.00
+Nov 18, 2025 7:04:22 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:19:15.655 to 2025-10-06T11:20:47.054 = 1 minutes, 31 seconds, 399000000 nanoseconds, distance = 108.00
+Nov 18, 2025 7:04:23 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:21:14.749 to 2025-10-06T11:21:38.66 = 0 minutes, 23 seconds, 911000000 nanoseconds, distance = 44.00
+Nov 18, 2025 7:04:23 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:22:34.662 to 2025-10-06T11:24:59.869 = 2 minutes, 25 seconds, 207000000 nanoseconds, distance = 115.00
+Nov 18, 2025 7:04:24 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:29:08.97 to 2025-10-06T11:31:33.461 = 2 minutes, 24 seconds, 491000000 nanoseconds, distance = 292.00
+Nov 18, 2025 7:04:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:32:22.858 to 2025-10-06T11:32:55.757 = 0 minutes, 32 seconds, 899000000 nanoseconds, distance = 76.00
+Nov 18, 2025 7:04:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:33:22.878 to 2025-10-06T11:35:40.261 = 2 minutes, 17 seconds, 383000000 nanoseconds, distance = 218.00
+Nov 18, 2025 7:04:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:36:21.972 to 2025-10-06T11:36:42.781 = 0 minutes, 20 seconds, 809000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:37:10.173 to 2025-10-06T11:37:25.272 = 0 minutes, 15 seconds, 99000000 nanoseconds, distance = 27.00
+Nov 18, 2025 7:04:26 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:37:50.173 to 2025-10-06T11:38:06.281 = 0 minutes, 16 seconds, 108000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:26 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:38:22.88 to 2025-10-06T11:39:45.384 = 1 minutes, 22 seconds, 504000000 nanoseconds, distance = 159.00
+Nov 18, 2025 7:04:26 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:40:25.677 to 2025-10-06T11:41:39.279 = 1 minutes, 13 seconds, 602000000 nanoseconds, distance = 149.00
+Nov 18, 2025 7:04:26 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:41:56.081 to 2025-10-06T11:42:06.179 = 0 minutes, 10 seconds, 98000000 nanoseconds, distance = 7.00
+Nov 18, 2025 7:04:26 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:42:10.983 to 2025-10-06T11:42:16.09 = 0 minutes, 5 seconds, 107000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:27 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:45:41.798 to 2025-10-06T11:47:17.595 = 1 minutes, 35 seconds, 797000000 nanoseconds, distance = 189.00
+Nov 18, 2025 7:04:27 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:47:40.891 to 2025-10-06T11:50:12.184 = 2 minutes, 31 seconds, 293000000 nanoseconds, distance = 290.00
+Nov 18, 2025 7:04:28 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:50:42.684 to 2025-10-06T11:50:59.788 = 0 minutes, 17 seconds, 104000000 nanoseconds, distance = 18.00
+Nov 18, 2025 7:04:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:51:36.887 to 2025-10-06T11:51:55.186 = 0 minutes, 18 seconds, 299000000 nanoseconds, distance = 17.00
+Nov 18, 2025 7:04:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:52:16.195 to 2025-10-06T11:52:31.687 = 0 minutes, 15 seconds, 492000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:53:00.585 to 2025-10-06T11:53:16.991 = 0 minutes, 16 seconds, 406000000 nanoseconds, distance = 18.00
+Nov 18, 2025 7:04:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:53:38.786 to 2025-10-06T11:53:55.401 = 0 minutes, 16 seconds, 615000000 nanoseconds, distance = 18.00
+Nov 18, 2025 7:04:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:54:22.004 to 2025-10-06T11:54:33.404 = 0 minutes, 11 seconds, 400000000 nanoseconds, distance = 24.00
+Nov 18, 2025 7:04:30 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:55:41.293 to 2025-10-06T11:56:17.503 = 0 minutes, 36 seconds, 210000000 nanoseconds, distance = 77.00
+Nov 18, 2025 7:04:30 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:56:35.098 to 2025-10-06T11:57:52.894 = 1 minutes, 17 seconds, 796000000 nanoseconds, distance = 115.00
+Nov 18, 2025 7:04:30 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:58:18.01 to 2025-10-06T11:59:30.814 = 1 minutes, 12 seconds, 804000000 nanoseconds, distance = 141.00
+Nov 18, 2025 7:04:31 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T11:59:59.603 to 2025-10-06T12:00:02.909 = 0 minutes, 3 seconds, 306000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:31 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:03:11.213 to 2025-10-06T12:04:53.213 = 1 minutes, 42 seconds, 0 nanoseconds, distance = 218.00
+Nov 18, 2025 7:04:32 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:05:16.303 to 2025-10-06T12:05:20.205 = 0 minutes, 3 seconds, 902000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:32 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:05:41.9 to 2025-10-06T12:05:55.608 = 0 minutes, 13 seconds, 708000000 nanoseconds, distance = 17.00
+Nov 18, 2025 7:04:32 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:06:16.507 to 2025-10-06T12:06:24.906 = 0 minutes, 8 seconds, 399000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:33 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:06:36.307 to 2025-10-06T12:06:42.923 = 0 minutes, 6 seconds, 616000000 nanoseconds, distance = 12.00
+Nov 18, 2025 7:04:33 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:07:23.922 to 2025-10-06T12:07:51.81 = 0 minutes, 27 seconds, 888000000 nanoseconds, distance = 38.00
+Nov 18, 2025 7:04:33 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:08:25.815 to 2025-10-06T12:08:51.214 = 0 minutes, 25 seconds, 399000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:33 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:09:25.51 to 2025-10-06T12:09:48.82 = 0 minutes, 23 seconds, 310000000 nanoseconds, distance = 39.00
+Nov 18, 2025 7:04:33 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:10:45.924 to 2025-10-06T12:11:01.927 = 0 minutes, 16 seconds, 3000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:33 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:11:27.625 to 2025-10-06T12:11:48.922 = 0 minutes, 21 seconds, 297000000 nanoseconds, distance = 25.00
+Nov 18, 2025 7:04:33 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:12:08.616 to 2025-10-06T12:12:27.617 = 0 minutes, 19 seconds, 1000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:34 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:12:53.711 to 2025-10-06T12:15:22.432 = 2 minutes, 28 seconds, 721000000 nanoseconds, distance = 229.00
+Nov 18, 2025 7:04:34 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:16:00.426 to 2025-10-06T12:16:23.924 = 0 minutes, 23 seconds, 498000000 nanoseconds, distance = 37.00
+Nov 18, 2025 7:04:35 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:16:56.828 to 2025-10-06T12:18:22.522 = 1 minutes, 25 seconds, 694000000 nanoseconds, distance = 146.00
+Nov 18, 2025 7:04:35 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:21:27.835 to 2025-10-06T12:22:39.335 = 1 minutes, 11 seconds, 500000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:35 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:23:24.431 to 2025-10-06T12:25:35.546 = 2 minutes, 11 seconds, 115000000 nanoseconds, distance = 284.00
+Nov 18, 2025 7:04:36 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:26:07.546 to 2025-10-06T12:26:23.937 = 0 minutes, 16 seconds, 391000000 nanoseconds, distance = 15.00
+Nov 18, 2025 7:04:36 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:26:47.354 to 2025-10-06T12:28:00.452 = 1 minutes, 13 seconds, 98000000 nanoseconds, distance = 138.00
+Nov 18, 2025 7:04:36 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T12:28:48.143 to 2025-10-06T12:30:15.135 = 1 minutes, 26 seconds, 992000000 nanoseconds, distance = 155.00
+Nov 18, 2025 7:04:37 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:17:07.344 to 2025-10-06T13:18:44.731 = 1 minutes, 37 seconds, 387000000 nanoseconds, distance = 185.00
+Nov 18, 2025 7:04:37 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:19:25.947 to 2025-10-06T13:19:53.833 = 0 minutes, 27 seconds, 886000000 nanoseconds, distance = 45.00
+Nov 18, 2025 7:04:37 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:20:28.636 to 2025-10-06T13:20:31.635 = 0 minutes, 2 seconds, 999000000 nanoseconds, distance = 6.00
+Nov 18, 2025 7:04:38 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:20:49.137 to 2025-10-06T13:20:57.132 = 0 minutes, 7 seconds, 995000000 nanoseconds, distance = 2.00
+Nov 18, 2025 7:04:38 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:21:27.547 to 2025-10-06T13:23:00.139 = 1 minutes, 32 seconds, 592000000 nanoseconds, distance = 202.00
+Nov 18, 2025 7:04:38 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:23:08.735 to 2025-10-06T13:23:10.435 = 0 minutes, 1 seconds, 700000000 nanoseconds, distance = 6.00
+Nov 18, 2025 7:04:38 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:23:33.441 to 2025-10-06T13:24:40.543 = 1 minutes, 7 seconds, 102000000 nanoseconds, distance = 128.00
+Nov 18, 2025 7:04:38 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:25:10.542 to 2025-10-06T13:26:13.139 = 1 minutes, 2 seconds, 597000000 nanoseconds, distance = 99.00
+Nov 18, 2025 7:04:39 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:26:36.242 to 2025-10-06T13:27:14.349 = 0 minutes, 38 seconds, 107000000 nanoseconds, distance = 82.00
+Nov 18, 2025 7:04:39 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:27:51.238 to 2025-10-06T13:28:56.731 = 1 minutes, 5 seconds, 493000000 nanoseconds, distance = 123.00
+Nov 18, 2025 7:04:39 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:29:22.359 to 2025-10-06T13:29:28.941 = 0 minutes, 6 seconds, 582000000 nanoseconds, distance = 23.00
+Nov 18, 2025 7:04:39 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:29:42.149 to 2025-10-06T13:30:43.944 = 1 minutes, 1 seconds, 795000000 nanoseconds, distance = 101.00
+Nov 18, 2025 7:04:39 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:33:53.136 to 2025-10-06T13:34:43.552 = 0 minutes, 50 seconds, 416000000 nanoseconds, distance = 110.00
+Nov 18, 2025 7:04:39 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:35:29.258 to 2025-10-06T13:35:43.258 = 0 minutes, 14 seconds, 0 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:40 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:36:07.244 to 2025-10-06T13:36:15.355 = 0 minutes, 8 seconds, 111000000 nanoseconds, distance = 7.00
+Nov 18, 2025 7:04:40 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:36:36.564 to 2025-10-06T13:36:42.842 = 0 minutes, 6 seconds, 278000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:40 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:36:56.866 to 2025-10-06T13:37:37.964 = 0 minutes, 41 seconds, 98000000 nanoseconds, distance = 82.00
+Nov 18, 2025 7:04:40 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:38:15.548 to 2025-10-06T13:38:51.256 = 0 minutes, 35 seconds, 708000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:41 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:39:27.043 to 2025-10-06T13:39:58.644 = 0 minutes, 31 seconds, 601000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:41 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:40:26.854 to 2025-10-06T13:40:52.646 = 0 minutes, 25 seconds, 792000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:41 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:41:06.944 to 2025-10-06T13:41:11.152 = 0 minutes, 4 seconds, 208000000 nanoseconds, distance = 7.00
+Nov 18, 2025 7:04:42 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:41:45.356 to 2025-10-06T13:41:48.247 = 0 minutes, 2 seconds, 891000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:42 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:42:07.648 to 2025-10-06T13:42:31.658 = 0 minutes, 24 seconds, 10000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:42 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:43:04.352 to 2025-10-06T13:43:31.15 = 0 minutes, 26 seconds, 798000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:42 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:43:42.966 to 2025-10-06T13:44:11.668 = 0 minutes, 28 seconds, 702000000 nanoseconds, distance = 50.00
+Nov 18, 2025 7:04:42 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:44:41.967 to 2025-10-06T13:45:11.157 = 0 minutes, 29 seconds, 190000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:42 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:45:57.365 to 2025-10-06T13:46:06.257 = 0 minutes, 8 seconds, 892000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:42 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:46:31.766 to 2025-10-06T13:46:49.055 = 0 minutes, 17 seconds, 289000000 nanoseconds, distance = 17.00
+Nov 18, 2025 7:04:43 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:47:11.958 to 2025-10-06T13:47:36.768 = 0 minutes, 24 seconds, 810000000 nanoseconds, distance = 54.00
+Nov 18, 2025 7:04:43 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:48:09.959 to 2025-10-06T13:48:33.361 = 0 minutes, 23 seconds, 402000000 nanoseconds, distance = 38.00
+Nov 18, 2025 7:04:43 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:48:48.154 to 2025-10-06T13:48:52.556 = 0 minutes, 4 seconds, 402000000 nanoseconds, distance = 3.00
+Nov 18, 2025 7:04:43 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:49:46.063 to 2025-10-06T13:49:50.157 = 0 minutes, 4 seconds, 94000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:43 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:50:16.577 to 2025-10-06T13:50:30.685 = 0 minutes, 14 seconds, 108000000 nanoseconds, distance = 47.00
+Nov 18, 2025 7:04:43 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:51:00.57 to 2025-10-06T13:51:06.079 = 0 minutes, 5 seconds, 509000000 nanoseconds, distance = 20.00
+Nov 18, 2025 7:04:44 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:51:10.073 to 2025-10-06T13:51:14.272 = 0 minutes, 4 seconds, 199000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:44 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:51:40.563 to 2025-10-06T13:51:44.761 = 0 minutes, 4 seconds, 198000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:44 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:52:14.459 to 2025-10-06T13:52:40.962 = 0 minutes, 26 seconds, 503000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:44 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:53:08.681 to 2025-10-06T13:53:09.169 = 0 minutes, 0 seconds, 488000000 nanoseconds, distance = 4.00
+Nov 18, 2025 7:04:45 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:53:25.972 to 2025-10-06T13:53:53.473 = 0 minutes, 27 seconds, 501000000 nanoseconds, distance = 44.00
+Nov 18, 2025 7:04:45 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:54:22.382 to 2025-10-06T13:54:46.076 = 0 minutes, 23 seconds, 694000000 nanoseconds, distance = 65.00
+Nov 18, 2025 7:04:45 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:55:15.58 to 2025-10-06T13:55:39.068 = 0 minutes, 23 seconds, 488000000 nanoseconds, distance = 51.00
+Nov 18, 2025 7:04:45 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:56:07.566 to 2025-10-06T13:56:17.982 = 0 minutes, 10 seconds, 416000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:45 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:56:27.281 to 2025-10-06T13:56:31.766 = 0 minutes, 4 seconds, 485000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:46 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T13:59:55.382 to 2025-10-06T14:01:32.689 = 1 minutes, 37 seconds, 307000000 nanoseconds, distance = 192.00
+Nov 18, 2025 7:04:46 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:02:03.584 to 2025-10-06T14:03:52.288 = 1 minutes, 48 seconds, 704000000 nanoseconds, distance = 136.00
+Nov 18, 2025 7:04:46 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:04:07.89 to 2025-10-06T14:05:50.177 = 1 minutes, 42 seconds, 287000000 nanoseconds, distance = 231.00
+Nov 18, 2025 7:04:47 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:06:19.675 to 2025-10-06T14:08:04.892 = 1 minutes, 45 seconds, 217000000 nanoseconds, distance = 235.00
+Nov 18, 2025 7:04:47 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:08:19.077 to 2025-10-06T14:08:23.393 = 0 minutes, 4 seconds, 316000000 nanoseconds, distance = 9.00
+Nov 18, 2025 7:04:47 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:11:14.625 to 2025-10-06T14:12:56.695 = 1 minutes, 42 seconds, 70000000 nanoseconds, distance = 216.00
+Nov 18, 2025 7:04:47 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:13:09.982 to 2025-10-06T14:13:15.106 = 0 minutes, 5 seconds, 124000000 nanoseconds, distance = 13.00
+Nov 18, 2025 7:04:47 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:13:43.104 to 2025-10-06T14:13:47.105 = 0 minutes, 4 seconds, 1000000 nanoseconds, distance = 6.00
+Nov 18, 2025 7:04:48 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:13:50.493 to 2025-10-06T14:13:53.194 = 0 minutes, 2 seconds, 701000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:48 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:14:25.589 to 2025-10-06T14:16:11.211 = 1 minutes, 45 seconds, 622000000 nanoseconds, distance = 239.00
+Nov 18, 2025 7:04:48 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:16:39.894 to 2025-10-06T14:18:21.695 = 1 minutes, 41 seconds, 801000000 nanoseconds, distance = 208.00
+Nov 18, 2025 7:04:48 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:21:35.396 to 2025-10-06T14:22:23.719 = 0 minutes, 48 seconds, 323000000 nanoseconds, distance = 100.00
+Nov 18, 2025 7:04:49 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:22:37.812 to 2025-10-06T14:22:45.297 = 0 minutes, 7 seconds, 485000000 nanoseconds, distance = 23.00
+Nov 18, 2025 7:04:50 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:23:18.798 to 2025-10-06T14:23:56.503 = 0 minutes, 37 seconds, 705000000 nanoseconds, distance = 92.00
+Nov 18, 2025 7:04:50 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:24:20.806 to 2025-10-06T14:24:47.213 = 0 minutes, 26 seconds, 407000000 nanoseconds, distance = 70.00
+Nov 18, 2025 7:04:50 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:24:59.002 to 2025-10-06T14:25:03.4 = 0 minutes, 4 seconds, 398000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:50 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:25:33.701 to 2025-10-06T14:25:38.401 = 0 minutes, 4 seconds, 700000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:51 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:25:54.499 to 2025-10-06T14:26:12.509 = 0 minutes, 18 seconds, 10000000 nanoseconds, distance = 28.00
+Nov 18, 2025 7:04:51 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:26:35.308 to 2025-10-06T14:26:43.718 = 0 minutes, 8 seconds, 410000000 nanoseconds, distance = 21.00
+Nov 18, 2025 7:04:51 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:27:26.911 to 2025-10-06T14:27:46.306 = 0 minutes, 19 seconds, 395000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:52 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:28:03.513 to 2025-10-06T14:28:14.206 = 0 minutes, 10 seconds, 693000000 nanoseconds, distance = 10.00
+Nov 18, 2025 7:04:52 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:28:28.402 to 2025-10-06T14:30:02.306 = 1 minutes, 33 seconds, 904000000 nanoseconds, distance = 106.00
+Nov 18, 2025 7:04:52 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:30:14.632 to 2025-10-06T14:30:26.905 = 0 minutes, 12 seconds, 273000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:53 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:30:48.511 to 2025-10-06T14:31:07.011 = 0 minutes, 18 seconds, 500000000 nanoseconds, distance = 21.00
+Nov 18, 2025 7:04:54 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:31:41.012 to 2025-10-06T14:33:19.912 = 1 minutes, 38 seconds, 900000000 nanoseconds, distance = 185.00
+Nov 18, 2025 7:04:55 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:33:43.224 to 2025-10-06T14:34:02.622 = 0 minutes, 19 seconds, 398000000 nanoseconds, distance = 30.00
+Nov 18, 2025 7:04:55 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:34:45.115 to 2025-10-06T14:36:29.723 = 1 minutes, 44 seconds, 608000000 nanoseconds, distance = 203.00
+Nov 18, 2025 7:04:55 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:36:55.928 to 2025-10-06T14:37:16.44 = 0 minutes, 20 seconds, 512000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:55 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:37:52.721 to 2025-10-06T14:39:23.932 = 1 minutes, 31 seconds, 211000000 nanoseconds, distance = 195.00
+Nov 18, 2025 7:04:55 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:39:33.133 to 2025-10-06T14:39:36.03 = 0 minutes, 2 seconds, 897000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:56 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:43:02.434 to 2025-10-06T14:43:05.323 = 0 minutes, 2 seconds, 889000000 nanoseconds, distance = 5.00
+Nov 18, 2025 7:04:56 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:43:33.731 to 2025-10-06T14:43:35.03 = 0 minutes, 1 seconds, 299000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:56 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:44:19.437 to 2025-10-06T14:46:25.144 = 2 minutes, 5 seconds, 707000000 nanoseconds, distance = 251.00
+Nov 18, 2025 7:04:56 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:46:57.828 to 2025-10-06T14:47:25.327 = 0 minutes, 27 seconds, 499000000 nanoseconds, distance = 35.00
+Nov 18, 2025 7:04:56 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:47:51.936 to 2025-10-06T14:50:19.444 = 2 minutes, 27 seconds, 508000000 nanoseconds, distance = 210.00
+Nov 18, 2025 7:04:57 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:50:38.648 to 2025-10-06T14:50:56.233 = 0 minutes, 17 seconds, 585000000 nanoseconds, distance = 24.00
+Nov 18, 2025 7:04:57 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:51:22.338 to 2025-10-06T14:51:42.547 = 0 minutes, 20 seconds, 209000000 nanoseconds, distance = 24.00
+Nov 18, 2025 7:04:58 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:52:13.952 to 2025-10-06T14:52:33.946 = 0 minutes, 19 seconds, 994000000 nanoseconds, distance = 21.00
+Nov 18, 2025 7:04:59 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:53:02.451 to 2025-10-06T14:53:21.645 = 0 minutes, 19 seconds, 194000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:04:59 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:53:52.951 to 2025-10-06T14:54:12.754 = 0 minutes, 19 seconds, 803000000 nanoseconds, distance = 28.00
+Nov 18, 2025 7:04:59 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:54:43.941 to 2025-10-06T14:54:47.942 = 0 minutes, 4 seconds, 1000000 nanoseconds, distance = 8.00
+Nov 18, 2025 7:05:00 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:55:05.863 to 2025-10-06T14:55:26.652 = 0 minutes, 20 seconds, 789000000 nanoseconds, distance = 22.00
+Nov 18, 2025 7:05:00 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T14:55:38.959 to 2025-10-06T14:56:18.764 = 0 minutes, 39 seconds, 805000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:00 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:02:01.069 to 2025-10-06T15:02:05.152 = 0 minutes, 4 seconds, 83000000 nanoseconds, distance = 32.00
+Nov 18, 2025 7:05:00 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:02:51.569 to 2025-10-06T15:03:29.16 = 0 minutes, 37 seconds, 591000000 nanoseconds, distance = 56.00
+Nov 18, 2025 7:05:00 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:03:57.46 to 2025-10-06T15:04:02.258 = 0 minutes, 4 seconds, 798000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:00 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:04:30.758 to 2025-10-06T15:05:07.563 = 0 minutes, 36 seconds, 805000000 nanoseconds, distance = 57.00
+Nov 18, 2025 7:05:01 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:05:45.159 to 2025-10-06T15:06:18.861 = 0 minutes, 33 seconds, 702000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:01 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:06:56.772 to 2025-10-06T15:07:40.266 = 0 minutes, 43 seconds, 494000000 nanoseconds, distance = 74.00
+Nov 18, 2025 7:05:01 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:08:57.876 to 2025-10-06T15:11:02.365 = 2 minutes, 4 seconds, 489000000 nanoseconds, distance = 216.00
+Nov 18, 2025 7:05:01 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:11:57.06 to 2025-10-06T15:12:00.611 = 0 minutes, 3 seconds, 551000000 nanoseconds, distance = 7.00
+Nov 18, 2025 7:05:01 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:12:11.271 to 2025-10-06T15:13:44.792 = 1 minutes, 33 seconds, 521000000 nanoseconds, distance = 203.00
+Nov 18, 2025 7:05:01 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:14:49.684 to 2025-10-06T15:16:22.483 = 1 minutes, 32 seconds, 799000000 nanoseconds, distance = 203.00
+Nov 18, 2025 7:05:02 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:21:32.39 to 2025-10-06T15:22:48.874 = 1 minutes, 16 seconds, 484000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:02 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:23:11.684 to 2025-10-06T15:25:10.586 = 1 minutes, 58 seconds, 902000000 nanoseconds, distance = 228.00
+Nov 18, 2025 7:05:02 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:25:39.587 to 2025-10-06T15:27:41.988 = 2 minutes, 2 seconds, 401000000 nanoseconds, distance = 268.00
+Nov 18, 2025 7:05:02 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:28:06.999 to 2025-10-06T15:30:03.189 = 1 minutes, 56 seconds, 190000000 nanoseconds, distance = 256.00
+Nov 18, 2025 7:05:02 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:30:46.596 to 2025-10-06T15:30:52.487 = 0 minutes, 5 seconds, 891000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:03 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:34:00.804 to 2025-10-06T15:34:05.402 = 0 minutes, 4 seconds, 598000000 nanoseconds, distance = 8.00
+Nov 18, 2025 7:05:03 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:34:17.6 to 2025-10-06T15:36:29.504 = 2 minutes, 11 seconds, 904000000 nanoseconds, distance = 204.00
+Nov 18, 2025 7:05:03 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:36:45.792 to 2025-10-06T15:37:51.809 = 1 minutes, 6 seconds, 17000000 nanoseconds, distance = 111.00
+Nov 18, 2025 7:05:03 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:38:16.997 to 2025-10-06T15:39:22.408 = 1 minutes, 5 seconds, 411000000 nanoseconds, distance = 110.00
+Nov 18, 2025 7:05:03 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:39:41.201 to 2025-10-06T15:41:46.917 = 2 minutes, 5 seconds, 716000000 nanoseconds, distance = 251.00
+Nov 18, 2025 7:05:04 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:42:13.806 to 2025-10-06T15:43:35.117 = 1 minutes, 21 seconds, 311000000 nanoseconds, distance = 182.00
+Nov 18, 2025 7:05:04 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:47:27.418 to 2025-10-06T15:49:35.025 = 2 minutes, 7 seconds, 607000000 nanoseconds, distance = 203.00
+Nov 18, 2025 7:05:04 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:49:52.922 to 2025-10-06T15:52:04.324 = 2 minutes, 11 seconds, 402000000 nanoseconds, distance = 260.00
+Nov 18, 2025 7:05:04 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:52:21.416 to 2025-10-06T15:54:28.118 = 2 minutes, 6 seconds, 702000000 nanoseconds, distance = 273.00
+Nov 18, 2025 7:05:04 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T15:54:57.827 to 2025-10-06T15:56:10.32 = 1 minutes, 12 seconds, 493000000 nanoseconds, distance = 138.00
+Nov 18, 2025 7:05:04 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:00:43.728 to 2025-10-06T16:00:44.339 = 0 minutes, 0 seconds, 611000000 nanoseconds, distance = 2.00
+Nov 18, 2025 7:05:05 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:01:11.743 to 2025-10-06T16:03:24.842 = 2 minutes, 13 seconds, 99000000 nanoseconds, distance = 207.00
+Nov 18, 2025 7:05:05 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:03:43.736 to 2025-10-06T16:05:40.64 = 1 minutes, 56 seconds, 904000000 nanoseconds, distance = 223.00
+Nov 18, 2025 7:05:06 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:10:11.348 to 2025-10-06T16:12:18.456 = 2 minutes, 7 seconds, 108000000 nanoseconds, distance = 251.00
+Nov 18, 2025 7:05:06 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:12:48.855 to 2025-10-06T16:13:56.959 = 1 minutes, 8 seconds, 104000000 nanoseconds, distance = 112.00
+Nov 18, 2025 7:05:06 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:17:57.751 to 2025-10-06T16:19:56.258 = 1 minutes, 58 seconds, 507000000 nanoseconds, distance = 111.00
+Nov 18, 2025 7:05:06 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:20:25.458 to 2025-10-06T16:22:17.554 = 1 minutes, 52 seconds, 96000000 nanoseconds, distance = 252.00
+Nov 18, 2025 7:05:06 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:22:41.072 to 2025-10-06T16:24:40.872 = 1 minutes, 59 seconds, 800000000 nanoseconds, distance = 254.00
+Nov 18, 2025 7:05:06 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:25:14.168 to 2025-10-06T16:26:23.063 = 1 minutes, 8 seconds, 895000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:07 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:33:43.272 to 2025-10-06T16:34:27.692 = 0 minutes, 44 seconds, 420000000 nanoseconds, distance = 74.00
+Nov 18, 2025 7:05:07 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:35:23.68 to 2025-10-06T16:36:00.993 = 0 minutes, 37 seconds, 313000000 nanoseconds, distance = 72.00
+Nov 18, 2025 7:05:08 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:36:43.793 to 2025-10-06T16:37:18.976 = 0 minutes, 35 seconds, 183000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:08 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:38:09.794 to 2025-10-06T16:38:45.496 = 0 minutes, 35 seconds, 702000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:08 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:39:24.279 to 2025-10-06T16:41:26.888 = 2 minutes, 2 seconds, 609000000 nanoseconds, distance = 253.00
+Nov 18, 2025 7:05:09 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:41:48.283 to 2025-10-06T16:43:39.293 = 1 minutes, 51 seconds, 10000000 nanoseconds, distance = 227.00
+Nov 18, 2025 7:05:09 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:44:09.085 to 2025-10-06T16:45:28.8 = 1 minutes, 19 seconds, 715000000 nanoseconds, distance = 44.00
+Nov 18, 2025 7:05:09 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:45:46.301 to 2025-10-06T16:46:36.195 = 0 minutes, 49 seconds, 894000000 nanoseconds, distance = 85.00
+Nov 18, 2025 7:05:09 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:51:13.913 to 2025-10-06T16:53:18.716 = 2 minutes, 4 seconds, 803000000 nanoseconds, distance = 215.00
+Nov 18, 2025 7:05:09 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:55:44.404 to 2025-10-06T16:57:36.909 = 1 minutes, 52 seconds, 505000000 nanoseconds, distance = 238.00
+Nov 18, 2025 7:05:09 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T16:58:06.119 to 2025-10-06T16:59:48.725 = 1 minutes, 42 seconds, 606000000 nanoseconds, distance = 194.00
+Nov 18, 2025 7:05:10 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:00:33.607 to 2025-10-06T17:00:57.52 = 0 minutes, 23 seconds, 913000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:10 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:01:26.116 to 2025-10-06T17:01:53.124 = 0 minutes, 27 seconds, 8000000 nanoseconds, distance = 32.00
+Nov 18, 2025 7:05:10 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:03:06.308 to 2025-10-06T17:03:33.827 = 0 minutes, 27 seconds, 519000000 nanoseconds, distance = 42.00
+Nov 18, 2025 7:05:11 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:13:03.833 to 2025-10-06T17:14:45.639 = 1 minutes, 41 seconds, 806000000 nanoseconds, distance = 106.00
+Nov 18, 2025 7:05:11 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:15:28.034 to 2025-10-06T17:17:19.945 = 1 minutes, 51 seconds, 911000000 nanoseconds, distance = 133.00
+Nov 18, 2025 7:05:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:17:49.13 to 2025-10-06T17:19:25.742 = 1 minutes, 36 seconds, 612000000 nanoseconds, distance = 107.00
+Nov 18, 2025 7:05:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:19:39.443 to 2025-10-06T17:19:46.849 = 0 minutes, 7 seconds, 406000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:20:14.629 to 2025-10-06T17:20:45.433 = 0 minutes, 30 seconds, 804000000 nanoseconds, distance = 44.00
+Nov 18, 2025 7:05:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:21:24.847 to 2025-10-06T17:22:28.447 = 1 minutes, 3 seconds, 600000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:22:51.641 to 2025-10-06T17:23:48.746 = 0 minutes, 57 seconds, 105000000 nanoseconds, distance = 103.00
+Nov 18, 2025 7:05:12 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:24:49.546 to 2025-10-06T17:24:57.538 = 0 minutes, 7 seconds, 992000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:13 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:31:43.962 to 2025-10-06T17:33:35.966 = 1 minutes, 52 seconds, 4000000 nanoseconds, distance = 115.00
+Nov 18, 2025 7:05:13 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T17:34:01.268 to 2025-10-06T17:35:40.861 = 1 minutes, 39 seconds, 593000000 nanoseconds, distance = 222.00
+Nov 18, 2025 7:05:13 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T18:36:29.731 to 2025-10-06T18:38:27.012 = 1 minutes, 57 seconds, 281000000 nanoseconds, distance = 210.00
+Nov 18, 2025 7:05:13 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T18:38:58.433 to 2025-10-06T18:40:40.369 = 1 minutes, 41 seconds, 936000000 nanoseconds, distance = 114.00
+Nov 18, 2025 7:05:13 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T18:43:58.638 to 2025-10-06T18:44:04.533 = 0 minutes, 5 seconds, 895000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:13 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T18:44:32.844 to 2025-10-06T18:46:28.426 = 1 minutes, 55 seconds, 582000000 nanoseconds, distance = 216.00
+Nov 18, 2025 7:05:14 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T18:46:54.625 to 2025-10-06T18:48:32.734 = 1 minutes, 38 seconds, 109000000 nanoseconds, distance = 223.00
+Nov 18, 2025 7:05:14 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T18:48:52.537 to 2025-10-06T18:50:19.647 = 1 minutes, 27 seconds, 110000000 nanoseconds, distance = 174.00
+Nov 18, 2025 7:05:14 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T18:50:41.624 to 2025-10-06T18:52:15.547 = 1 minutes, 33 seconds, 923000000 nanoseconds, distance = 110.00
+Nov 18, 2025 7:05:15 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T18:55:37.938 to 2025-10-06T18:58:00.65 = 2 minutes, 22 seconds, 712000000 nanoseconds, distance = 147.00
+Nov 18, 2025 7:05:15 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T18:58:32.637 to 2025-10-06T19:00:21.255 = 1 minutes, 48 seconds, 618000000 nanoseconds, distance = 197.00
+Nov 18, 2025 7:05:15 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:00:46.843 to 2025-10-06T19:02:15.743 = 1 minutes, 28 seconds, 900000000 nanoseconds, distance = 198.00
+Nov 18, 2025 7:05:15 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:02:32.943 to 2025-10-06T19:03:28.745 = 0 minutes, 55 seconds, 802000000 nanoseconds, distance = 105.00
+Nov 18, 2025 7:05:15 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:07:00.161 to 2025-10-06T19:08:02.445 = 1 minutes, 2 seconds, 284000000 nanoseconds, distance = 121.00
+Nov 18, 2025 7:05:15 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:08:17.959 to 2025-10-06T19:08:31.648 = 0 minutes, 13 seconds, 689000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:16 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:08:54.05 to 2025-10-06T19:10:04.166 = 1 minutes, 10 seconds, 116000000 nanoseconds, distance = 119.00
+Nov 18, 2025 7:05:16 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:10:36.563 to 2025-10-06T19:12:22.86 = 1 minutes, 46 seconds, 297000000 nanoseconds, distance = 74.00
+Nov 18, 2025 7:05:16 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:12:45.063 to 2025-10-06T19:12:59.164 = 0 minutes, 14 seconds, 101000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:17 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:13:34.166 to 2025-10-06T19:13:39.86 = 0 minutes, 5 seconds, 694000000 nanoseconds, distance = 2.00
+Nov 18, 2025 7:05:18 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:14:02.86 to 2025-10-06T19:14:08.353 = 0 minutes, 5 seconds, 493000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:18 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:14:37.46 to 2025-10-06T19:15:35.574 = 0 minutes, 58 seconds, 114000000 nanoseconds, distance = 98.00
+Nov 18, 2025 7:05:18 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:15:59.572 to 2025-10-06T19:16:53.378 = 0 minutes, 53 seconds, 806000000 nanoseconds, distance = 102.00
+Nov 18, 2025 7:05:18 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:17:16.769 to 2025-10-06T19:18:06.056 = 0 minutes, 49 seconds, 287000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:19 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:18:30.969 to 2025-10-06T19:19:19.964 = 0 minutes, 48 seconds, 995000000 nanoseconds, distance = 88.00
+Nov 18, 2025 7:05:19 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:19:44.565 to 2025-10-06T19:20:24.576 = 0 minutes, 40 seconds, 11000000 nanoseconds, distance = 86.00
+Nov 18, 2025 7:05:19 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:20:49.376 to 2025-10-06T19:21:25.965 = 0 minutes, 36 seconds, 589000000 nanoseconds, distance = 70.00
+Nov 18, 2025 7:05:20 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:25:25.885 to 2025-10-06T19:27:38.586 = 2 minutes, 12 seconds, 701000000 nanoseconds, distance = 248.00
+Nov 18, 2025 7:05:20 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:28:23.191 to 2025-10-06T19:28:58.79 = 0 minutes, 35 seconds, 599000000 nanoseconds, distance = 71.00
+Nov 18, 2025 7:05:20 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:29:22.976 to 2025-10-06T19:29:56.888 = 0 minutes, 33 seconds, 912000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:21 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:30:20.686 to 2025-10-06T19:30:46.274 = 0 minutes, 25 seconds, 588000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:22 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:31:09.073 to 2025-10-06T19:31:30.278 = 0 minutes, 21 seconds, 205000000 nanoseconds, distance = 34.00
+Nov 18, 2025 7:05:22 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:32:07.294 to 2025-10-06T19:32:22.594 = 0 minutes, 15 seconds, 300000000 nanoseconds, distance = 26.00
+Nov 18, 2025 7:05:22 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:32:44.281 to 2025-10-06T19:32:55.479 = 0 minutes, 11 seconds, 198000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:22 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:33:15.675 to 2025-10-06T19:33:21.878 = 0 minutes, 6 seconds, 203000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:22 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:34:17.184 to 2025-10-06T19:34:22.385 = 0 minutes, 5 seconds, 201000000 nanoseconds, distance = 23.00
+Nov 18, 2025 7:05:23 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:34:37.478 to 2025-10-06T19:34:43.696 = 0 minutes, 6 seconds, 218000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:23 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:34:48.98 to 2025-10-06T19:37:04 = 2 minutes, 15 seconds, 20000000 nanoseconds, distance = 255.00
+Nov 18, 2025 7:05:23 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:41:04.595 to 2025-10-06T19:43:14.903 = 2 minutes, 10 seconds, 308000000 nanoseconds, distance = 118.00
+Nov 18, 2025 7:05:23 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:43:33.406 to 2025-10-06T19:45:39.593 = 2 minutes, 6 seconds, 187000000 nanoseconds, distance = 201.00
+Nov 18, 2025 7:05:23 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:45:58.201 to 2025-10-06T19:48:10.111 = 2 minutes, 11 seconds, 910000000 nanoseconds, distance = 247.00
+Nov 18, 2025 7:05:23 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:48:27.61 to 2025-10-06T19:50:02.501 = 1 minutes, 34 seconds, 891000000 nanoseconds, distance = 177.00
+Nov 18, 2025 7:05:23 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:54:35.401 to 2025-10-06T19:54:47.013 = 0 minutes, 11 seconds, 612000000 nanoseconds, distance = 16.00
+Nov 18, 2025 7:05:24 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:54:47.503 to 2025-10-06T19:54:53.815 = 0 minutes, 6 seconds, 312000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:24 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:54:54.213 to 2025-10-06T19:56:49.716 = 1 minutes, 55 seconds, 503000000 nanoseconds, distance = 213.00
+Nov 18, 2025 7:05:24 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:57:07.71 to 2025-10-06T19:58:36.418 = 1 minutes, 28 seconds, 708000000 nanoseconds, distance = 100.00
+Nov 18, 2025 7:05:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T19:58:56.125 to 2025-10-06T19:59:28.22 = 0 minutes, 32 seconds, 95000000 nanoseconds, distance = 58.00
+Nov 18, 2025 7:05:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:00:01.516 to 2025-10-06T20:00:37.016 = 0 minutes, 35 seconds, 500000000 nanoseconds, distance = 68.00
+Nov 18, 2025 7:05:25 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:00:40.724 to 2025-10-06T20:00:40.926 = 0 minutes, 0 seconds, 202000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:26 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:00:55.508 to 2025-10-06T20:03:07.432 = 2 minutes, 11 seconds, 924000000 nanoseconds, distance = 259.00
+Nov 18, 2025 7:05:26 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:03:36.924 to 2025-10-06T20:03:44.023 = 0 minutes, 7 seconds, 99000000 nanoseconds, distance = 4.00
+Nov 18, 2025 7:05:26 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:07:58.837 to 2025-10-06T20:09:57.528 = 1 minutes, 58 seconds, 691000000 nanoseconds, distance = 231.00
+Nov 18, 2025 7:05:27 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:10:29.028 to 2025-10-06T20:10:33.738 = 0 minutes, 4 seconds, 710000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:27 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:11:03.924 to 2025-10-06T20:13:09.231 = 2 minutes, 5 seconds, 307000000 nanoseconds, distance = 120.00
+Nov 18, 2025 7:05:27 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:19:46.154 to 2025-10-06T20:22:25.741 = 2 minutes, 39 seconds, 587000000 nanoseconds, distance = 112.00
+Nov 18, 2025 7:05:27 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:22:52.243 to 2025-10-06T20:24:57.76 = 2 minutes, 5 seconds, 517000000 nanoseconds, distance = 253.00
+Nov 18, 2025 7:05:28 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:29:21.559 to 2025-10-06T20:31:24.36 = 2 minutes, 2 seconds, 801000000 nanoseconds, distance = 106.00
+Nov 18, 2025 7:05:28 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:31:47.859 to 2025-10-06T20:33:41.255 = 1 minutes, 53 seconds, 396000000 nanoseconds, distance = 245.00
+Nov 18, 2025 7:05:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:34:10.371 to 2025-10-06T20:34:21.665 = 0 minutes, 11 seconds, 294000000 nanoseconds, distance = 0.00
+Nov 18, 2025 7:05:29 PM helper.HarvestingTimeCalc calculateHarvestingTimeAndDistance
+INFO: Harvestered from 2025-10-06T20:34:58.56 to 2025-10-06T20:36:53.855 = 1 minutes, 55 seconds, 295000000 nanoseconds, distance = 239.00

@@ -1,0 +1,927 @@
+Prospekt Produktübersicht Kartoffeltechnik
+Betriebsanleitung Panther 2S, Ausgabe 1 (150 dpi)
+Prospekt ROPA Tiger 6S deutsch
+Gebruiksaanwijzing Maus 6, Versie 1 (150dpi)
+Sonderdruck profi 01-2023 ROPA Maus 6 (Doppelseitenansicht) DE / EN
+Softwarestände vor Auslieferung
+İşletme kılavuzu Maus 6, 1. Baskı (150dpi)
+Legenda pojistek Maus 6
+Prospect ROPA Tiger 6S english
+Standheizung_Pin_147_Prüfung
+安全图例 巧鼠 6
+Driftsvejledning Maus 6, Udgave 1 (150dpi)
+Transportskizze Ropa Bunkermaus 6
+Säkringsförteckning Maus 6
+Ersatzteilliste Blattbergeband
+Datenschutzhinweise und Einwilligung für Kaufvertrag zur Nutzung von ROPA R-Connect Telematik
+Návodu k používání Maus 6, vydání 1 (150dpi)
+Fuse diagram Maus 6
+Betriebsanleitung Maus 6, Ausgabe 1 (300dpi)
+Légende des fusibles Maus 6
+Bruksanvisning Maus 6, Utgåva 1 (150dpi)
+操作说明书 巧鼠 6, 第1版
+Betriebsanleitung Maus 6, Ausgabe 1 (150dpi)
+Betriebsanleitung Tiger 6S, Ausgabe 1 (300dpi)
+Instrukcja obsługi Keiler 1, Generacja 2, Wydanie 6 (150dpi)
+Ersatzteilliste Maus 6
+Betriebsanleitung Keiler 1, Generation 2, Ausgabe 6 (150dpi)
+Návod k používání Keiler 1, 2. generace, 6. vydání (150dpi)
+Bedienungsanleitung R-Connect Ausgabe 1.0 Stand 09.2020
+Gebruiksaanwijzing Keiler 1, Generatie 2, Versie 6 (150dpi)
+Пояснение к предохранителям Maus 6
+EN 2023-07-25 ROPA Keiler 2 RK21 DoubleSelect und Krautschlaeger 07
+Sicherungslegende Maus 6
+DE 2023-07-31 ROPA Keiler 2 RK21 Doubleselect und Krautschlaeger 08
+ROPA Software Update Info Saisonstart 2023, RT23-003  und RP23-003
+SI21L2102 Neigungsverstellung Deckband
+Operating Manual Maus 6, Edition 1 (150dpi)
+Manual de instruções Keiler 1, Geração 2, Edição 6 (150dpi)
+Driftsvejledning Keiler 1, Generation 2, udgave 6 (150dpi)
+Instrukcja obsługi Maus 6, Wydanie 1 (150dpi)
+Notice d'utilisation Maus 6, Édition 1 (150dpi)
+Manual de utilizare Keiler 1, Generația 2, Ediția 6
+Sikringsoversigt Maus 6
+Használati útmutató Keiler 1, 2. generáció, 6. kiadás (150dpi)
+Manuale di istruzioni Keiler 1, Generation 2, edizione 6 (150dpi)
+Operating Manual Keiler 1, Generation 2, Edition 6 (150dpi)
+Návod k používání Keiler 2 Classic, 1. generace, 4. vydání (150dpi)
+Руководство по эксплуатации Keiler 2 Classic, Поколение 1, Выпуск 4 (150dpi)
+Driftsvejledning Keiler 2 Classic, Generation 1, udgave 4 (150dpi)
+Manual de utilizare Keiler 2 Classic, Generația 1, Ediția 4 (150dpi)
+Руководство по эксплуатации Keiler 1, Поколение 2, Выпуск 6 (150dpi)
+Gebruiksaanwijzing Keiler 2 Classic, Generatie 1, Versie 4 (150dpi)
+Notice d'utilisation Keiler 2 Classic, 1è génération, Édition 4 (150dpi)
+Betriebsanleitung Keiler 2 Classic, Generation 1, Ausgabe 4 (150dpi)
+Manual de instrucciones original Desbrozadora, Edición 2 (300dpi)
+Betriebsanleitung Krautschläger, Ausgabe 2 (300dpi)
+Notice d'utilisation Keiler 1, 2è génération, Édition 6 (150dpi)
+электрических схем Maus 6
+Instrukcja obsługi Keiler 2 Classic, Generacja 1, Wydanie 4 (150dpi)
+Zugang mySQL_English
+test
+Notice d'utilisation Keiler 2, 1è génération, Édition 6.1 (150dpi)
+Manual de utilizare Mașină pentru îndepărtarea vegetației culturilor agricole, Versiunea 2 (300dpi)
+Tłumaczenie oryginalnej instrukcji obsługi Rozdrabniacz łętów, Wydanie 2
+Légende des fusibles BunkerMaus 6
+Gebruiksaanwijzing Keiler 2, Generatie 1, Versie 6.1 (150dpi)
+Manual de instrucciones Keiler 2, Generación 1, Edición 6.1 (150dpi)
+Návodu k používání Keiler 2, 1. generace, vydání 6.1 (150dpi)
+Руководство по эксплуатации Keiler 2, Поколение 1, Выпуск 6.1 (150dpi)
+Wiring Diagram Maus 6
+E901430GB Operating Manual Keiler 2 Classic, Generation 1, Edition 4 (150dpi)
+Driftsvejledning Topknuser, Udgave 2 (300dpi)
+Driftsvejledning Keiler 2, Generation 1, udgave 6.1 (150dpi)
+Operating Manual Keiler 2, Generation 1, Edition 6.1 (150dpi)
+20240430_100256
+E901429DE Ausgabe 3.0 Fahrerschulung Keiler 1 Generation 2 (300dpi)
+E901428DE Ausgabe 3.0 Fahrerschulung Keiler 2 Generation 1 (300dpi)
+E901453DE Ausgabe 1 Leitfaden Kranverladung Keiler (300dpi)
+Operating Manual Haulm topper, Edition 2 (300dpi)
+E901428GB Ausgabe 3.0 Fahrerschulung Keiler 2 Generation 1 (300dpi)
+Leganda van de zerkeringen Maus 6
+E901428GB Ausgabe 3.0 Fahrerschulung Keiler 2 Generation 1 (300dpi)
+Betriebsanleitung Keiler 2, Generation 1, Ausgabe 6.1 (150dpi)
+Post-harvest check Keiler1
+Nacherntecheck Keiler2 RK21
+Post-harvest check Keiler2 RK21
+Post-harvest check Keiler2 Classic RK21
+E901428GB Ausgabe 3.0 Fahrerschulung Keiler 2 Generation 1 (300dpi)
+Nacherntecheck Keiler1
+Special tools Keiler
+Sicherungslegende BunkerMaus 6
+Verfügbare Scharvarianten Keiler 1 und Keiler 2
+ROPA Übergabebestätigung_0
+Confirmation de remise ROPA
+EU-Tygenehmigung RKA - 00350_00_0
+ROPA First Use Record
+EU-Typgenehmigung RKB - 00351_01
+Reifen und Verbindungseinrichtungen - RK# 02 (1)
+EU-Typgenehmigung RKB - 00351_00_0
+Informationen zur Betriebserlaubnis in Deutschland - RK# 01
+ROPA Handover confirmation_0
+E901453ES Número 1 Guía para cargar grúas Keiler (300dpi)
+Informationen zur Maschinenzulassung - 02
+Procès verbal de réception ROPA
+ROPA Protokoll Ersteinsatz
+Informationen zur Betriebserlaubnis in Deutschland - RKS 00
+EU-Typgenehmigung RKA - 00350_01
+EU-Typvereinbarung RKS - 00384_00
+SI21H0403 Ultraschallsensor austauschen
+SI21H0002 Softwareupdate RK21
+SI12H0601 Umbau auf Doppelweitwinkelgelenkwelle
+SI12H0502 Reparaturblech Bunker
+SI12H0203 Hubarm Siebkanal verstärken
+SI12H0401 Kabelverlegung B570
+SI12H0602 Doppelte Weitwinkel-Gelenkwelle nachrüsten
+SI21H0301 Ausräumer Antriebsrad Igel2
+SI21H0202 Mittenrad Überleitwelle
+SI21H0103 Steinsicherung verstärken
+SI21H0901 Stecker der Drucksensoren am PVG vertauscht
+Spezialwerkzeuge Keiler
+SI21H0503 Nachrüstung am Bunkerbefüllschlitten
+SI21H0304 Schleifleisten am UFK umrüsten (Robalon)
+SI21H0201 Siebkette 1 schleift am Mittelholm
+SI21H0501 Gummischeiben Rollbodenantriebswelle
+SI21H0103 Steinsicherung verstärken_Englisch
+SI21H0304 Schleifleisten am UFK umrüsten (Robalon)_Englisch
+SI12H0902 ISOBUS Kabelsatz tauschen Bj 16
+SI21H0403 Ultraschallsensor austauschen_Englisch
+SI21H0303 Schleifleisten am UFK umrüsten (Robalon)
+SI21H0202 Mittenrad Überleitwelle_Englisch
+SI21H0201 Siebkette 1 schleift am Mittelholm_Englisch
+SI21H0802 Hydraulikverschraubung Ableitwalze
+SI12H0302 Abstreifer am Igel 1 (Antriebsräder) nachrüsten
+SI21H0802 Hydraulikverschraubung Ableitwaltze
+SI21H0503 Nachrüstung am Bunkerbefüllschlitten_Englisch
+SI21H0501 Gummischeiben Rollbodenantriebswelle_Englisch
+SI21H0303 Schleifleisten am UFK umrüsten (Robalon)_Englisch
+20240430_100132
+SI12H0303 Distanzmuffe am Igel 1 nachrüsten_Englisch
+SI12H0203 Hubarm Siebkanal verstärken_Englisch
+SI12J0501 Abdeckgummi an Rollbodenumlenkung ersetzen
+SI21H0901 Stecker der Drucksensoren am PVG vertauscht_Englisch
+SI21H0101 Lagerbefestigung am Oberrohr überprüfen_Englisch
+SI21H0002 Softwareupdate RK21_Englisch
+SI12H0902 ISOBUS Kabelsatz tauschen Bj.16_Englisch
+SI12J0801 Druckspeicher für Druckausgleich der Magnetventile montieren
+SI12H0601 Umbau auf Doppelweitwinkelgelenkwelle_Englisch
+SI12H0302 Abstreifer am Igel 1 (Antriebsräder) nachrüsten Englisch
+SI12H0602 Doppelte Weitwinkel-Gelenkwelle nachrüsten_Englisch
+SI12H0401 Kabelverlegung B570_Englisch
+SI12H0502 Reparaturblech Bunker_Englisch
+SI21J0901 Zusätzlichen Winkelgeber B589 Achse Sicherheit montieren
+SI21J0601 Rahmen über Achse verstärken
+SI21J0204 Gewindeklotz (Anschlag am Rahmen Vorderbau) nachschweißen
+SI21J0902 Zusätzlichen Winkelgeber B589 Achse Sicherheit Triebachse montieren
+SI21J0003 Softwareupdate RK21
+SI21J0804 Maschinen mit Überladerbunker überarbeiten
+SI21J0202 Befestigungsbolzen von Schubstrebe prüfen ggf. nachschweißen
+SI21J0803 Steuerschieber für Deichsel und Achslenkung am LVS-Block ersetzen
+SI21J0502 Bunkerblech hinten verschrauben
+SI12J0803 Steuerschieber für Deichsel und Achslenkung am LVS-Block ersetzen
+SI21J0801 Position Drucksensor B550 richtig stellen.
+SI21J0903 Bedienelement Bunker gegen Bedienelement frei belegbar ersetzen
+SI21J0201 Position der Feder vom Bandspanner Siebkette 1 ändern
+SI21J0805 Blaue Staubkappen für hydraulische Vorbereitung montieren
+SI21J1001 Aufkleber für Mindesreifendruck aufkleben
+SI12J0003 Softwareupdate RK12
+SI21J0002 Neues Softwareupdate verfügbar
+SI12J0402 Abdeckblech am Verlesebandrahmen befestigen
+SI21J0101 Verbindung an den halben Dammrollen nachrüsten
+SI12J0802 Hydraulikleitung für LVS-Block ersetzen
+SI21J0603 Seitendeckel groß überprüfen
+Komplettierung Zusatzachse Keiler 2
+SI21J0301 Plane Schmutzaustrageband
+SI21J0302 Antriebsmotor UFK 1 und UFK 2 prüfen
+SI21J0501 Bunkerbefülltuch überprüfen
+SI12J0803 Exchange the control spools for drawbar and axle
+SI12J0501 exchange the cover rubber on the walking floor deflection
+SI21J0304 Antrieb der Antriebswelle Igel 1 auf festen Sitz prüfen
+SI21J0203 Maximaldruck Antriebe Siebkette 1 reduzieren
+SI12J0003 Software update RK12
+SI21J0203 Reduce max. pressure of sieve conveyor 1 drive
+SI21J0303 Anschlagbleche für Krautfedern bei 5mm Federn verbauen
+SI12J0801 Mount a pressure accumulator for pressure compensation of solenoid valves
+SI21J0303 Install stop protective plates for the leaf springs with 5 mm springs
+Bestätigungsformular_DE
+SI21J0304 Check the drive of the pintle belt 1 drive shaft for tightness
+SI21J0501 Check the bunker filling soft floor
+SI21J0903 Replace the bunker control panel with a freely assignable control panel
+SI21J0805 Mount blue dust caps for hydraulic preparation
+SI21K0102 Dammrollen aus Kunststoff
+SI21J0902 Mount an additional angle sensor B589 axle safety drive axle
+SI21J0803 Exchange the control spools for drawbar and axle steering on 7-part LVS block
+SI21J0602 Mount a steel wiper at the transfer shaft
+SI21J0601 Reinforcement of the frame above the axle
+SI21J1001 Aufkleber für Mindesreifendruck aufkleben_Englisch
+SI21J0101 Install connection at the half ridge rollers
+SI21J0502 screw the bunker sheet plate at the rear
+SI21J0801 Correct position of the pressure sensor B550
+SI21J0804 Update machines with overloading bunker
+SI21J0802 Mount a pressure accumulator for pressure compensation of solenoid valves
+SI21J0603 check the large side cover
+SI12K0101 Krauteinziehrollen mit größerem Durchmesser
+SI21K0901 Deichselautomatik nach Feldende
+SI12K0901 Kabel für zusätzliche Scheinwerfer Überarbeitung 2020-08-19
+SI12K0401 Aufsatzbleche für RK12 mit Sortierung
+SI12K0201 Abdeckungen für Antriebswelle Siebkette 1
+SI21K0601 Befestigung des Bolzens vom Deichselzylinder
+SI21K0104 Krauteinziehrollen mit größerem Durchmesser
+SI21K0103 Halter für Krauteinziehrolle
+SI21K0107 Abstreifer für Scheibensech
+SI12K0301 Übergang Igel 1 schmal-breit
+SI21K0101 Nachrüstung halbe Dammrollen
+SI21K0105 Arm für Zylinder Tiefenführung
+SI21K0302 Anschlag für Krautfedern
+SI21K0106 Spindelverlängerung für Scheibensech
+SI21K0307 Ausräumer für Antrieb Igel 2
+SI21K0303 Zusätzliche Umlenkrolle für Krautkette
+SI21K0304 Abweisbleche für Igel Antriebswellen
+SI21K0305 Zusätzliche Krautabreißstange Position unten
+SI21K0904 Neuer Notausschalter Traktorkabine
+SI12J0802 Exchange the hydraulic line for the 6-part LVS block
+SI21K0306 Verschleißplatten für Igelschlösser
+SI12K0901 Cable for additional headlights 2020-08-19
+SI21K0501 Bunker Nachrüstsatz im Ropa ET-Lager erhältlich
+SI21K0401 Höhenverstellbare Podeste auf dem Verlesestand
+SI21K0201 Krautabweiser unter Igel 4 Im ET-Lager erhältlich
+SI21K0301 Neuer Halter für Rahmen Schmutzaustrageband
+SI21K0902 Halterung an Armlehne für Bedienelement Bunkersteuerung
+SI21K0104 Leaf loading rollers with larger diameter
+SI21K0603 Werkzeugkasten an Deichsel
+SI21K0502 Arretierung für Bunkerbefüllschlitten
+SI21K0602 Abweiser an Deichselzylinder
+SI21K0401 Height-adjustable platforms on the sorting stand
+SI21K0308 Triple deflector rollers for pintle belt 2 update
+SI21K0306 Wear plates for pintle belt locks
+SI21K0304 Deflecting plates for pintle drive shafts
+SI21K0303 An additional deflector roller for the leaf chain
+SI21K0302 Protection for leaf springs
+SI21K0301 A new holder for the dirt removal belt frame
+SI21K0107 Wipers for disc coulter
+SI21K0106 Spindle extension for disc coulter
+SI21K0105 Arm for the depth guide cylinders
+SI21K0103 Holder for leaf loading roller
+SI21K0101 Retrofit set for half ridge rollers
+SI21K0102 Plastic ridge roller
+SI12K0601 Drawbar retrofit set
+SI21K0305 Additional leaf removal rod bottom position
+SI21K0307 Cleaner for pintle belt 2 drive
+SI21K0502 Latch for bunker filler slide
+SI21K0901 Drawbar automatic function after the end of field
+SI21K0501 Bunker retrofit set available in the Ropa spare parts warehouse
+Transportskizze RP2S mit Zusatzfahrwerk
+Transportskizze RT6S mit Zusatzfahrwerk
+SI21K0201 Leaf deflector available under pintle belt 4 in the Ropa spare parts warehouse
+SI21K0603 Tool box on drawbar
+SI12K0201 Covers for drive shaft of sieve conveyor 1
+SI21K0002 New software update Müller Terminal Touch 800 available
+SI12K0301 Transition pintle belt 1 narrow and wide
+SI21K0602 Deflector on drawbar cylinder
+SI21K0601 Fastening of the drawbar cylinder bolt
+SI21K0902 Holding bracket on armrest for control element bunker steering
+SI21K0904 New emergency stop switch for the tractor cabin
+Transportskizze RT6S ohne Zusatzfahrwerk
+Transportskizze Ropa Maus 6
+SI21K0903 Cable for additional headlights 2020-08-19
+Transportskizze Transportwagen RW-XL mit Roder
+Transportskizze Transportwagen RW-XL ohne Roder
+SI21L2302 Abdeckung Hubspindeltrieb
+SI21L0306 Schraubenabdeckung UFK
+SI21L2304 Vordere Tragrollen Igel 1 abtrennen
+SI12L0801 Hydraulik Hangausgleich
+SI21L0201 Seitenführungsarm Aufnahme ersetzen
+SI21L0303 Abstreifer für Igelband 1
+SI21L0103 Antriebswelle Schwadaufnahme
+SI12L2601 Sicherung Lüfter 30 Ampere - Lüfter mit Softstartfunktion
+SI12L0901 Softwareupdate RK12
+SI21L0301 Spritzschutz UFK
+SI12L0401 Neue Abwurfrutsche für Sammelkasten
+SI21L0901 Softwareupdate RK21_DE
+SI21L0302 Seitliche Gummiabdeckung an Rahmen UFK nachrüsten
+SI21L0502 Rahmen Bunkerwanne Überladerbunker
+SI21L2201 Ausschwenkbare Reinigungswalze
+SI21L2101 Achse Krauteinziehrollen kürzen
+SI21L2303 Gummihalter Beimengenband
+SI12L0501 Stützblech für Einlaufgummi der Bunkerrückwand
+SI21L0305 Wechselsystem UFK DAW4
+SI21L2305 Abstreifer Schmutzaustrageband
+SI21L0305 Change system UFK DAW 4
+SI21L2401 Verstärkungsbleche Verlesestandtüren
+SI21L2102 Modification of swath pickup inclination_GB
+SI21L1001 Maintain the minimum tyre pressure
+SI21L2901 Neuer Kabelbaum B570; B36
+SI21L2404 Gummihalter hinteres Verleseband
+SI21L2601 Abdeckung Zusatzachse
+SI21L0304 Winkelverstellung ALW 3
+SI21L2301 Antriebsräder Igel 2 tauschen
+SI21L2405 Reparaturblech Rutsche Beimenge
+SI21L2408 Umlenkwelle Verleseband nachrüsten
+SI21L2407 Steinklappen Verlesebänder umrüsten
+SI21L2402 VA-Blech Befestigung Verlesetisch
+SI21L2406 Anbindung Sammelkasten
+SI21L0307 Umlaufender Finger Kamm Antriebsräder lockern sich
+SI21L2403 Abstützung Leiter
+SI21L2409 Verstärkungsblech Sortierung
+SI21L2501 XL Bunker Gitteraufsatz
+SI21L2303 Rubber opposite support for transition from pintle belt 2 to the trash conveyor_GB
+SI21L2301 Replace drive wheels of pintle belt 2_GB
+SI21L2304 Remove front support rollers of pintle belt 1_GB
+SI21L0306 Screw cover UFK
+SI21L0101 Securing plates for share carrier shaft fastening
+Betriebsanleitung Panther 2S, Ausgabe 1 (300dpi)
+SI12L0501 Support plate for infeed rubber of bunker rear wall
+SI21L2306 Set of wipers_GB
+SI21L0501 Replace the drive wheels of overloading bunker
+SI21L0304 Angle adjustment of deflector roller pintle belt 3
+SI21L0301 UFK splash guard
+SI21L0201 Replace the pickup side guide arm
+SI21L0801 Retrofit the double lowering brake valve of the overloading bunker
+SI12L0901 Software update RK12_EN
+SI21L2401 Reinforcing plate for sorting platform door_GB
+SI12L2601 30 amp fuse for electric fan - fan with soft-start function_GB
+SI21L2404 Retainer bracket for rubber of picking conveyor_GB
+SI12L0401 New discharge spout for collection box
+SI21L0502 Bunker trough frame of overloading bunker
+SI21L2602 Reifen mit Wasser befüllen
+SI12L0801 Hydraulic slope compensation
+SI21L0403 New lever on the discharge chute for sorting container_GB
+SI21L2103 Umbau Hydraulikmotoren Schwadaufnahme
+SI21L0303 Wipers for pintle belt 1
+SI21L2302 Cover for the lifting spindle drive of the front leaf spring unit_GB
+SI21L2901 Cable harness of B570; B36_GB
+SI21L2407 Retrofitting stone flaps on picking conveyors_GB
+SI21L2201 Retractable holder for cleaning roller_GB
+SI21L2202 Verstärkung Schüttlerwelle
+SI21L0901 Softwareupdate RK21_EN
+SI21L0802 Adjust the double lowering brake valve of slope compensation
+SI21L2101 Shorten the axle of the leaf loading roller_GB
+SI21L0305 Wechselsystem UFK DAW4
+SI21L2406 Collection box connection_GB
+SI21N0201 Abstand Drehzahlsensor Siebkette 1 einstellen
+SI21L2502 Gummi Bunkerrückwand
+SI21L2602 Filling tires with water_GB
+SI21L2601 Cover for additional axle_GB
+SI21L2412 Reinforced side plates of potato crusher_GB
+SI21L2405 Repair plate for collection box fold plate_GB
+SI21L2412 Verstärkte Seitenteile Kartoffelquetsche
+SI21M0103 Fanghaken Aufnahme
+SI21L2801 B550 neue Position
+SI21L2603 Verstärkung Schubstange
+SI21L2408 Deflector shaft for front picking conveyor_GB
+SI21M0201 Schweißnähte Querrohr kontrollieren
+Set the LS pressure relief valve
+SI21L2413 Retrofit the rubber cover on the collection box_GB
+SI21L2410 RK21-II Retrofitting collection box to a larger flap cover_GB
+SI21L0305 Change system UFK – DAW 4
+SI21N0802 Tandempumpe Lüfterantrieb
+SI21L2411 RK21 Retrofitting collection box to a larger flap cover_GB
+SI21N0401 Aufsatzgummi Abwurfschacht
+SI21L2411 RK21 Modification de la trémie de collecte avec clapet plus large
+SI12M0901 Verpflichtendes Softwareupdate
+SI21L2603 Reinforcement for the push rod
+SI21L2202 Agitator shaft reinforcement
+SI21L2801 Different position for the pressure sensor B550
+SI21L2103 Modification of Hydraulic motors on swath pickup_GB
+SI21N0801 SI62N1101 SI83N0901 Änderung Ölfiltergehäuse
+SI21M0102 Federentlastung Dammtrommel
+SI12N0401 Gummi an Verleseband
+SI21N0803 Blende in Verlesebandantrieb
+SI21M0402 Reversible trash conveyor
+SI21M0401 Verstärkung Verlesebandrahmen
+SI21N0401 Attachment rubber for discharge chute
+SI12M0901 Obligatory software update
+SI21M0201 Check weld seams on the transverse tube of the sieving channel
+SI21N0501 Bunker attachment for standard bunker
+SI21N0301 Rubber for the 3-part deflector roller
+SI21M0901 Obligatory software update
+SI21M0801 Check valve in shaker drive
+SI21N0802 Retrofit a more powerful tandem pump
+SI21M0501 Führung Bunker einklappen
+SI21N0101 3-Teiliger Abstreifer Dammtrommel
+SI21N0301 Gummi an 3-fach ALW
+SI21M0102 Ridge roller spring relief
+SI21N0201 Adjustment of the rotation speed sensor for sieve conveyor 1
+SI21M0103 Pickup hook
+SI21M0402 Beimengenband reversieren
+SI21L2501 XL bunker grating attachment_GB
+SI21L2411 RK21 größerer Klappdeckel Sammelkasten
+SI21M0401 Reinforcement plates for bunker filling conveyor cylinder
+SI21M0501 Guide plate fold in bunker
+SI21L2410 RK21-II größerer Klappdeckel Sammelkasten
+SI21N0803 Orifice plate in picking conveyor drive
+SI21L2413 Gummiabdeckung Sammelkasten
+SI12N0401 Rubber for picking conveyor
+SI21N0801 SI62N1101 SI83N0901 Change in oil filter housing
+Anleitung Funktionalitäten Software Updates für Tiger 6S, Panther 2S, Maus6 ENTWURF
+SI21J0301 Plane Schmutzaustrageband_Englisch
+SI21J0302 Check drive motors of UFK 1 and UFK 2
+Confirmation
+SI12J0401 Antriebskette der Sortierung schleift  Verlesebandrahmen_Englisch
+SI21L2403 Ladder support_GB
+SI21L2409 Reinforcement of picking conveyor frame at sorting_GB
+SI12K0601 Nachrüstsatz Anrodedeichsel
+SI21M0901 Verpflichtendes Softwareupdate
+SI21J0204 Re-weld the threaded block (stop at frame front end)
+SI21K0002 Neues Softwareupdate Müller Terminal Touch 800 verfügbar_DE_ENG
+SI21M0901 Verpflichtendes Softwareupdate_Französisch
+SI21L2402 Additional screw connection on picking conveyor side wall_GB
+20240514_114425
+SI21P0501 Abstreifer Überleitwelle Überladebunker
+SI12P0501 Retrofit tension strap on picking table support arm
+SI21P0302 Cover for the drive wheel of pintle belt 3
+Nachrüstungskatalog ROPA Keiler 1
+SI12P0501 Zuglasche Bunker
+E901392DE Werkstatthandbuch Keiler 2, Ausgabe 4 (300dpi)
+SI21P0203 Siebkettenspanner RK22 nachrüsten
+SI21P0302 Abdeckung Antriebsrad Igel 3
+Nachrüstungskatalog ROPA Keiler 2
+SI21P0501 Wipers for overloading bunker transfer shaft
+SI21L0403 Neuer Hebel am Abwurfschacht für Sortierbehälter
+SI21P0304 Abstreifer Antriebsräder Igel 2
+Retrofit catalogue Keiler 1
+SI21P0203 Retrofit sieve conveyor tensioner on RK22
+Retrofit catalogue Keiler 2
+SI21P0301 Modification of the leaf spring fastening
+E901431DE Werkstatthandbuch Keiler 2 Classic, Ausgabe 2 (300dpi)
+SI21P0301 Änderung in Befestigung Krautfedern
+SI21P0303 Neue Position Krautfedernreihe
+E901431RU Справочник по ремонту Keiler 2 Classic, Выпуск 2 (300dpi)
+E901425DE Werkstatthandbuch Keiler 1, Generation 2, Ausgabe 3 (300dpi)
+E901392FR Manuel d'atelier Keiler 2, Édition 4 (300dpi)
+SI21P0201 Überleitwelle in Krauttrennung
+E901392RU Справочник по ремонту Keiler 2, Выпуск 4 (300dpi)
+SI12P0301 Additional leaf removal rod
+SI21P0201 Transfer shaft for leaf separation
+SI21P0303 New position of leaf spring row
+E901392GB Workshop Manual Keiler 2, Edition 4 (300dpi)
+Bild ROPA Keiler 2 RK22L Überladebunker
+SI66R1101 Fahrantriebspumpe Vorsorgetausch Risiko Schwenkwiegenlager RT6_RT6S mit ANLEITUNG
+Available share variants for Keiler 1 and Keiler 2
+E901431FR Manuel d'atelier Keiler 2 Classic, 1è génération, Édition 2 (300dpi)
+Dílenská příručka Keiler 2 Classic, 1. generace, 2. vydání (300dpi)
+E901425GB Workshop Manual Keiler 1, Generation 2, Edition 3 (300dpi)
+E901425RU Справочник по ремонту Keiler 1, Поколение 2, Выпуск 3 (300dpi)
+Bild ROPA Keiler2 RK22 Ausgeklappt von hinten links oben
+Instrukcja obsługi Keiler 2, Generacja 1, Wydanie 6.1 (150dpi)
+Bild ROPA Keiler2 RK22 ausgeklappt Schwadaufnahme
+E901431GB Workshop Manual 2 Classic, Edition 2 (300dpi)
+الإصدار 1, Maus 6 دليل تشغيل
+WhatsApp Image 2022-03-28 at 5_50_50 PM
+20240514_114407
+Workshop Manual Maus 6, Editoion 1 (150dpi)
+Podręcznik warsztatowy Keiler 1, Generacja 2, Wydanie 3 (300dpi)
+SI12J0401 Antriebskette der Sortierung schleift Verlesebandrahmen
+Werkstatthandbuch Maus 6, Ausgabe 1 (150dpi)
+DocumetnsImage
+Maus 6 mit LKW am Feld
+Руководство по эксплуатации Maus 6, Выпуск 1 (150dpi)
+DE-2021-10-10 Pressemeldung Neuvorstellung der ROPA Maus 6
+SI21L0802 Doppelsenkbremsventil Hangausgleich einstellen
+SI21L0501 Antriebsräder Überladerbunker ersetzen
+SI12J0402 Abdeckblech am Verlesebandrahmen befestigen_Englisch
+2230732-3850_Foto_008
+2230732-3850_Foto_007
+Legenda bezpieczników Maus 6
+2230732-3850_Foto_001
+E901453GB Issue 1 Guide to Crane Loading Keiler (300dpi)
+Notice d'utilisation originale Broyeur de fanes, Édition 2 (300dpi)
+E901429GB Ausgabe 3.0 Fahrerschulung Keiler 1 Generation 2 (300dpi)
+SI21K0308 Dreifachableitwalzen auf Igel 2 Update
+SI21L2306 Abstreifer Set
+Nacherntecheck Keiler2 Classic RK21
+SI12K0101 Leaf loading rollers with larger diameter
+SI12K0401 Top sheet plates for picking conveyor frame
+SI21J0901 Mount an additional angle sensor B589 axle safety
+SI21J0201 Reposition the spring of the belt tensioner sieve conveyor
+SI21J0802 Druckspeicher für Druckausgleich der Magnetventile montieren
+SI21H0301 Ausräumer Antriebsrad Igel2_Englisch
+SI12H0303 Distanzmuffe am Igel 1 nachrüsten
+Transportskizze RP2S ohne Zusatzfahrwerk
+Manual de instrucciones Keiler 1, Generación 2, Edición 6 (150dpi)
+SI12P0301 Zusätzliche Krautabreißstange
+Manuale di istruzioni Maus 6, Edizione 1 (150dpi)
+SI21M0801 Rückschlagventil Schüttler
+LS DBV einstellen
+SI21L2305 Wipers for dirt discharge conveyor_GB
+SI21L2502 Rubber on the bunker rear wall
+SI21L0103 Drive shaft of swath pickup
+SI21L0302 Retrofit side rubber cover on UFK frame
+SI21L1001 Mindestreifendruck einhalten
+SI21L0801 Doppelsenkbremsventil Überladerbunker nachrüsten
+Ohne Rollen Spanisch
+SI21P0304 Wipers for pintle belt 2 drive wheels
+SI21N0101 Retrofit set for triple wiper
+ropa_products_2022 test
+ApplicationLayer-Re-calculation Proces_testing_main_flow_this is a tset aaaaaaaaaaaaaaaaaa
+Originele gebruiksaanwijzing Loofklapper, Uitgave 2 (300dpi)
+0b41611f8b8845daa2b448f353081d26
+Sales
+ApplicationLayer-Re-calculation Proces_testing_main_flow_this is a tset aaaaaaaaaaaaaaaaaa
+KP0212
+FAP Plus
+Single_View_Details
+2024-04-26-Log.GWROPA_MYROPACAS-MYROPACAS_TASK
+myROPA uploaded by Sadaqat Hussain Shah for Ticket 015313
+SI21N0501 Nachrüstsatz Bunkeraufsatz
+SI21M0101 Installation of stop protective plates for retaining flaps
+SI21M0101 Anschlagbleche Rückhalteklappen
+SI21L0101 Sicherungsblech Scharträgerwelle
+SI21J0602 Stahlabstreifer an Überleitwelle montieren
+SI21J0202 Check the fixing bolt oft the thrust rod and re-weld if necessary
+E-Plan mit Symbolerklärung Maus 6
+myROPA uploaded by Sadaqat Hussain Shah for Ticket 015313
+myROPA uploaded by Sadaqat Hussain Shah for Ticket 015313
+test von Christina
+Test Internet URL
+Manuel d'atelier Keiler 1, Génération 2, Édition 3 (300dpi)
+E901392CZ Dílenská příručka Keiler 2, 4. vydání (300dpi)
+Machine doc RT6
+myROPA uploaded by Rizwan Bashir for Ticket 013467
+test von Christina Deutsch
+Podręcznik warsztatowy Keiler 2, Generacja 1, Wydanie 4 (300 dpi)
+Manual de instrucciones Keiler 2 Classic, Generación 1, Edición 4 (150dpi)
+Anschreiben Ausbau Verteilerklotz an Fahrantriebspumpe RT RP (deutsch)
+Cover letter removal of distributor block on the traction drive pump RT RP (EN)
+Перевод оригинального руководства по эксплуатации Ботвосбиватель, Выпуск 2 (300dpi)
+SI65P1101EN Instructions for removing the distributor block on the traction drive pump RT RP
+SI21K0903 Kabel für zusätzliche Scheinwerfer Überarbeitung 2020-08-19
+Anleitung Flashen RT6S, RP2S, RM6 - mit USB-Stick R-Touch 18-09-2020 Deutsch
+SI21H0101 Lagerbefestigung am Oberrohr überprüfen
+ANPR_UML_Aktivitaetsdiagramm
+V1 spanisch
+TEST 27.06.2024 DE zweite Seite
+V1 deutsch
+20240430_100436
+20240430_100350
+20240430_102718
+20240430_100247
+20240430_100307
+20240430_100318
+20240430_100314
+20240430_101725
+20240430_100328
+20240430_100408
+20240430_102315
+20240430_101338
+Test_myropa_Tiger6s_cz.docx
+Test_myropa_Tiger6s_deutsch.docx
+SI66R0801 Rubber buffers under tilt sensor
+SI66R0801 Gummipuffer unter Neigungssensor montieren
+20240507_153105
+20240507_091446
+20240430_101633
+240403_030B
+240403_026B
+240403_024B
+240403_015B
+240403_010B
+20240507_153323
+20240507_152527
+20240507_154643
+20240507_154410
+20240507_152513
+20240507_091522
+240403_005B
+WhatsApp Image 2024-02-15 at 14.42.31
+6P2219 Rami dyfer(11)
+6P2219 Rami dyfer(6)
+6P2219 Rami dyfer(1)
+240327_014B
+240327_010B
+240327_002B
+240327_017B
+Schadens Bilder Notlenkpumpe Herrenberg
+IMG-20240115-WA0014
+Zdjęcie WhatsApp 2024-01-15 o 11.00.37_10dc3628
+IMG-20240115-WA0012
+IMG-20240115-WA0010
+IMG-20240115-WA0007
+IMG-20240115-WA0005
+Zdjęcie WhatsApp 2024-01-16 o 15.34.34_f7b2bee7
+20231222_150223
+20231222_134027
+6M2055
+ae7c1865-6211-4ca8-989f-3b0591dcd989
+2230696-3740_Foto_016
+IMG-20231207-WA0006
+Zdjęcie WhatsApp 2023-12-01 o 11.47.19_c4a2271b
+29-11-2023
+17-11-2023 (1)
+Zdjęcie WhatsApp 2023-11-27 o 11.42.02_b93ba19d
+Zdjęcie WhatsApp 2023-11-27 o 11.39.49_9dfc64db
+IMG-20231116-WA0005
+IMG-20231121-WA0018
+IMG-20231121-WA0015
+IMG-20231120-WA0002
+IMG-20231120-WA0001
+IMG-20231120-WA0000
+6F1426
+IMG-20231115-WA0023
+IMG-20231115-WA0025
+IMG-20231115-WA0022
+IMG-20231115-WA0019
+Stammdaten 6E1362
+Wideo WhatsApp 2023-11-25 o 09.59.15_92101646
+Zdjęcie WhatsApp 2023-11-23 o 14.56.28_91db7e5f
+Zdjęcie WhatsApp 2023-11-22 o 13.00.17_4d8cc24b
+Zdjęcie WhatsApp 2023-11-22 o 12.59.41_68c41ba0
+873384b7-8262-4f45-b548-fb466a59ada5
+Statistik Maschine 6M2059
+Stahlklotz 6L1998
+Stahlklotz 6K1916
+Stammdaten 6J1795
+Statistik Maschine 6G1534
+Stahlklotz 6G1534
+20230408_173951
+Vidange réducteur  arrière gauche au 09-11-2023
+SI65P1101DE Anleitung Verteilerklotz Aluminium an Fahrantriebspumpe ausbauen RT RP
+SI65P1101RU Снять АЛЮМИНИЕВЫЙ распределительный блок привода движения и TR RP
+6N1572 Neue Pumpe
+6H1574  (5)
+6H1574  (4)
+IMG-20231103-WA0012
+6P2219  (13)
+6P2219  (10)
+6H1572 Ełwja (3)
+6H1574 SOLANUM Späne im Filter
+6L1976 (7)
+6L1976 (4)
+Risse 7
+Risse 11
+Risse 12
+394076162_1377316129529747_9110181883006726866_n
+387521030_1515193622638869_6016664895859542372_n
+387521030_1515193622638869_6016664895859542372_n
+WhatsApp Bild 2023-10-11 um 08.48.32_c23d1dc8
+8P1743 Teleskop ein-ausfahren Diagnose Eingang WhatsApp Video 2023-10-11 at 15.08.08
+8P1743 Teleskop ein-ausfahren Bewegung WhatsApp Video 2023-10-11 at 14.35.54 (1)
+56b19678-f62b-4429-96b7-e55841b9b7f3
+6ef51084-0ea5-4ea2-94ac-9c83511b1250
+Das neue Temrminal
+Das alte Terminal
+8J1491 Besuch Gruber 2023-10-04 017
+8J1491 Besuch Gruber 2023-10-04 012
+8J1491 Besuch Gruber 2023-10-04 010
+8J1491 Besuch Gruber 2023-10-04 008
+das alte Terminal
+IMG-20230929-WA0001
+20230915_092759
+20230915_092542
+20230915_085837
+20230915_085944
+20230915_085858
+20230915_090332
+Screenshot wenn Flansch 120° verdreht montiert von innen Ticket 011133
+IMG_2126
+Walze innen
+IMG_20230926_105148
+20240507_161525
+20240513_120413
+20240430_100355
+20240430_102208
+240403_028B
+240403_025B
+240403_021B
+240403_020B
+240403_019B
+240403_004B
+240403_003B
+240403_002B
+WhatsApp Video 2024-02-15 at 13.34.53
+WhatsApp Image 2024-02-15 at 15.08.19
+WhatsApp Image 2024-02-15 at 14.42.32
+6P2219 Rami dyfer(13)
+6P2219 Rami dyfer(10)
+6P2219 Rami dyfer(5)
+6P2219 Rami dyfer(4)
+6P2219 Rami dyfer(3)
+6P2219 Rami dyfer(1)
+V1-240327_001B  (1)
+240327_018B
+240327_019B
+240327_011B
+240327_009B
+240327_006B
+240327_005B
+240327_003B
+240327_002B
+Bilder Notlenkpumpe Herrenberg
+IMG-20240115-WA0016
+IMG-20240115-WA0015
+Wideo WhatsApp 2024-01-13 o 10.42.34_e6eb5ce9
+IMG-20240115-WA0011
+IMG-20240115-WA0009
+Zdjęcie WhatsApp 2024-01-16 o 15.39.03_6b9cec11
+Zdjęcie WhatsApp 2024-01-16 o 15.34.34_e627d3b9
+Zdjęcie WhatsApp 2024-01-16 o 15.34.32_369a9ea3
+IMG_20230924_130313_676 (Media)
+7P0248
+7K0206
+ROLBIS 2
+20231201_071511 2
+Wideo WhatsApp 2023-12-18 o 07.13.21_28481f03
+Zdjęcie WhatsApp 2023-12-18 o 07.13.21_0816bc72
+2230696-3740_Foto_014
+Zdjęcie WhatsApp 2023-12-01 o 11.47.19_99b49063
+25-11-2023 (1)
+17-11-2023 (2)
+Zdjęcie WhatsApp 2023-11-27 o 11.42.02_ecc77e26
+Zdjęcie WhatsApp 2023-11-27 o 11.39.49_9dfc64db
+Zdjęcie WhatsApp 2023-11-27 o 11.39.48_f3df7900
+Aluklotz ausgebaut 7N0231
+IMG-20231121-WA0017
+IMG-20231117-WA0005
+IMG-20231115-WA0030
+IMG-20231115-WA0028
+IMG-20231115-WA0022
+IMG-20231115-WA0023
+IMG-20231115-WA0025
+IMG-20231115-WA0033
+Aluklotz 6E1362
+a78c54fb-97e9-421d-8970-4bd576a20676
+Wideo WhatsApp 2023-11-22 o 08.24.26_6c50c5b1
+Betriebsstunden 6M2005 15.11.2023
+Stahlklotz 6J1795
+Stammdaten 6H1642
+Stahlklotz 6H1642
+Statistik Maschine 6G1535
+Stahlklotz 6G1535
+RT6_6H1563_Hlavinka_kostka žlutá_železná (2)
+RT6_6J1689_ZP_Otice_kostka žlutá_železná (1)
+RT6_6J1689_ZP_Otice_kostka žlutá_železná (4)
+RT6_6J1689_ZP_Otice_kostka žlutá_železná (3)
+Vidange réducteurs essieu centrale au 09-11-2023
+Vidange réducteur avant au 01-08-23 (7)
+IMG-20231103-WA0018
+IMG-20231103-WA0017
+6P2219  (24)
+6P2219  (21)
+6P2219  (19)
+6P2219  (20)
+6P2219  (15)
+6P2219  (12)
+6P2219  (11)
+6P2219  (9)
+6P2219  (7)
+6P2219  (5)
+6P2219  (1)
+6L1976 (6)
+ET Pos. 19
+Risse 8
+Risse 9
+Version
+Statistik
+Risse
+Risse 1
+Wideo WhatsApp 2023-10-05 o 07.32.56_b16833a6
+Das alte Terminal
+8J1491 Besuch Gruber 2023-10-04 013
+8J1491 Besuch Gruber 2023-10-04 009
+20230915_092532
+VID-20230927-WA0001
+VID-20230927-WA0000
+Fotos
+Screenshot wenn Flansch 120° verdreht montiert Ticket 011133
+Screenshot wenn Flansch korrekt montiert Ticket 011133
+Das neue Terminal
+WhatsApp Bild 2023-09-23 um 18.11.38
+Notizzettel aus myROPA Kunde Mängel an 8P1733 2023-09-22 um 14.16.32
+Bild Scharkörper Scharabstand eng, WhatsApp Image 2023-09-25 à 10.33.49
+Bild Scharkörper Scharabstand zu groß, WhatsApp Image 2023-09-25 à 16.14.48
+20240514_114437
+20240514_114355
+20240513_120433
+240403_009B
+WhatsApp Image 2024-02-15 at 15.07.06
+6P2219 Rami dyfer(18)
+6P2219 Rami dyfer(17)
+6P2219 Rami dyfer(15)
+6P2219 Rami dyfer(9)
+6P2219 Rami dyfer(8)
+6P2219 Rami dyfer(7)
+6P2219 Rami dyfer(2)
+Attachment-1
+240327_016B
+240327_013B
+240327_004B
+240327_001B
+240327_020B
+Notlenkpumpe Maus 5 8J1508 LMZ Herrenberg
+IMG_20240228_130713_583 (Media)
+IMG-20240115-WA0017
+Zdjęcie WhatsApp 2024-01-15 o 11.00.36_4a9114f9
+Zdjęcie WhatsApp 2024-01-15 o 11.00.35_a0c91e33
+IMG-20240115-WA0008
+IMG-20240115-WA0006
+Zdjęcie WhatsApp 2024-01-16 o 15.39.03_067ef958
+Zdjęcie WhatsApp 2024-01-16 o 15.34.35_03af8df4
+20231222_132531
+IMG_20230924_130247_149 (Media)
+Zdjęcie WhatsApp 2023-12-18 o 07.13.21_8f72ae0a
+Zdjęcie WhatsApp 2023-12-18 o 07.13.21_81984b29
+3f811216-3e09-4e24-a482-68d6f2b72243
+Zdjęcie WhatsApp 2023-12-07 o 08.25.17_5636d30a
+Zdjęcie WhatsApp 2023-12-01 o 11.47.19_39e7a0fb
+Zdjęcie WhatsApp 2023-12-01 o 11.47.19_5f0dc729
+29-11-2023 2
+25-11-2023 (2)
+Zdjęcie WhatsApp 2023-11-27 o 11.39.49_a9fb312c
+Statistik Maschine 7N0231
+IMG-20231116-WA0007
+IMG-20231116-WA0006
+IMG-20231117-WA0004
+IMG-20231115-WA0029
+IMG-20231115-WA0023
+IMG-20231115-WA0034
+Aluklotz ausgebaut 6E1362
+20231123_141757
+20231123_141700
+Zdjęcie WhatsApp 2023-11-23 o 14.57.17_3ce64b07
+Zdjęcie WhatsApp 2023-11-22 o 13.00.02_b712e445
+WhatsApp Image 2023-11-22 à 16.23.26_e7df8cc8
+Wideo WhatsApp 2023-11-22 o 08.24.26_8b4c77f3
+Stahlklotz 6M2059
+Statistik Maschine 6L1998
+Stammdaten 6H1570
+Stahlklotz 6H1570
+IMG_20231114_110815
+6H1609
+6F1427
+RT6_6H1563_Hlavinka_kostka žlutá_železná (1)
+Vidange réducteur avant au 01-08-23 (6)
+Vidange réducteur avant au 01-08-23 (5)
+Capture d'écran 2023-11-08 144813
+Capture d'écran 2023-11-08 144813
+6H1574 Neue Pumpe
+6H1574  (2)
+IMG-20231103-WA0016
+IMG-20231103-WA0015
+IMG-20231103-WA0014
+IMG-20231103-WA0013
+6P2219 Video
+6P2219  (22)
+6P2219  (17)
+6P2219  (16)
+6P2219  (14)
+6P2219  (8)
+6P2219  (6)
+6P2219  (3)
+6H1572 Ełwja (2)
+6H1572 Ełwja (1)
+6L1976 (1)
+6L1976 (5)
+6L1976 (3)
+po_2023-10-30_11-20_B2ASC-54449-2023
+Risse 6
+Risse 5
+Risse 4
+Terminal
+Risse 13
+Risse 3
+Risse 10
+PXL_20231013_132522915.TS
+IMG-20231011-WA0022
+bf8e5b09-0b99-4b36-ac23-a5787856ebf3
+a9ccf0d4-bc14-4916-a53f-2ec0be310d04
+2536088c-08d5-4689-9397-5623e1127b9e
+210a40ad-5c79-4a58-80f6-2ce8cda4fde4
+6d3fc1c1-faa0-4141-b590-bc0f253c2de7
+240403_029B
+d989f938-eca9-4e07-bb89-3d1071f86a42
+Das neue Terminal
+Das neue Temrminal
+8J1491 Besuch Gruber 2023-10-04 016
+8J1491 Besuch Gruber 2023-10-04 015
+8J1491 Besuch Gruber 2023-10-04 011
+8J1491 Besuch Gruber 2023-10-04 018
+das neue Terminal
+IMG-20230929-WA0002
+IMG-20230929-WA0003
+20230915_092753
+20230915_090208
+20230915_090335
+20230915_090247
+19f540a7-e069-4480-90e4-a2419edf2bdf
+Das alte Terminal
+Bild1 Whatsapp Kunde
+Bild Scharkörper Scharabstand zu groß, WhatsApp Image 2023-09-25 à 10.33.50
+Bild Scharkörper Scharabstand zu groß, WhatsApp Image 2023-09-25 à 16.31.36
+20240430_100343
+240403_023B
+240403_018B
+240403_017B
+240403_011B
+240403_008B
+240403_007B
+240403_006B
+240327_022B
+240327_007B
+IMG-20240115-WA0018
+Zdjęcie WhatsApp 2024-01-15 o 11.00.37_ede80f11
+Zdjęcie WhatsApp 2023-12-01 o 11.47.19_65c945dd
+Zdjęcie WhatsApp 2023-11-27 o 11.42.02_b61f7ae3
+IMG-20231121-WA0016
+IMG-20231115-WA0022
+Stahlklotz 6M2005
+Betriebsstunden 6K1916 15.11.2023
+RT6_6H1563_Hlavinka_kostka žlutá_železná (3)
+RT6_6J1689_ZP_Otice_kostka žlutá_železná (2)
+Vidange réducteur avant au 01-08-23 (4)
+6H1574  (3)
+6P2219  (23)
+6P2219  (4)
+6P2219  (2)
+6L1976 (2)
+Risse 2
+394076162_1377316129529747_9110181883006726866_n
+8P1743 Teleskop ausfahren WhatsApp Video 2023-10-11 at 15.08.08 (1)
+8P1743 Teleskop ein-ausfahren Diagnose Ausgänge WhatsApp Video 2023-10-11 at 14.35.54
+65741a55-ec10-4a2c-9f5d-f1194bfb7c64
+Das alte Terminal
+8J1491 Besuch Gruber 2023-10-04 014
+20230915_090752
+VID-20230927-WA0000
+Screenshot wenn Flansch 120° verdreht montiert von aussen Ticket 011133
+6fe29e36-aa67-40c1-b7e0-a0df394e9aaa
+1.Siebkette 40er gerissen 4

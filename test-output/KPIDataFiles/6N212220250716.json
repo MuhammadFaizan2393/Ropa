@@ -1,0 +1,72 @@
+[
+  {
+    "unit": "ha",
+    "kpi": "Harvested area",
+    "value": "16.4"
+  },
+  {
+    "unit": "ha/h",
+    "kpi": "Ø Area output",
+    "value": "0.96"
+  },
+  {
+    "unit": "km/h",
+    "kpi": "Ø Harvesting speed",
+    "value": "7.4"
+  },
+  {
+    "unit": "l/ha",
+    "kpi": "Ø Fuel consumption field",
+    "value": "36.7"
+  },
+  {
+    "unit": "h",
+    "kpi": "Engine operating hours",
+    "value": "17:08"
+  },
+  {
+    "unit": "h",
+    "kpi": "Harvesting time",
+    "value": "08:13"
+  },
+  {
+    "unit": "km",
+    "kpi": "Road distance",
+    "value": "40.32"
+  },
+  {
+    "unit": "l/ha",
+    "kpi": "Ø Fuel consumption lifting",
+    "value": "27.1"
+  },
+  {
+    "unit": "m/ha",
+    "kpi": "Ø Empty run field",
+    "value": "1735"
+  },
+  {
+    "unit": "l",
+    "kpi": "Total consumption",
+    "value": "662.4"
+  },
+  {
+    "unit": "ha",
+    "kpi": "Harvested area",
+    "value": "2391.1"
+  },
+  {
+    "unit": "h",
+    "kpi": "Engine operating hours",
+    "value": "3253:53"
+  },
+  {
+    "unit": "ha",
+    "kpi": "Harvested area",
+    "value": "431.4"
+  },
+  {
+    "unit": "h",
+    "kpi": "Engine operating hours",
+    "value": "624:07"
+  }
+]
